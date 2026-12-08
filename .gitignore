@@ -1,31 +1,16 @@
-# Python caches
+# Python caches & test artifacts
 __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Local environment and logs
-.env
-.env.local
-.env.*.local
-*.log
-npm-debug.log*
-demo_output.txt
-
-# Generated data stores and build output
-brag-output/*
-!brag-output/brag.mp4
-!brag-output/brag.jpg
+# Generated databases & vector stores
 *.db
 *.db-wal
 *.db-shm
 chroma_db/
+
+# Frontend dependencies & build output
 node_modules/
 dist/
 dist-ssr/
 .vite/
-
-# Editor and OS artifacts
-.vscode/
-.idea/
-.DS_Store
-Thumbs.db
