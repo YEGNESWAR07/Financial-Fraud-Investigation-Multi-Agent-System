@@ -1,3 +1,7 @@
+# Environment files
+.env
+.env.*
+
 # Python caches & test artifacts
 __pycache__/
 *.py[cod]
