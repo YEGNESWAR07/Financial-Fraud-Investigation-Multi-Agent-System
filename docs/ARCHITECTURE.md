@@ -27,6 +27,25 @@ Ollama directly, which keeps the provider replaceable and the architectural cons
 On startup, SQLite schema migration deduplicates legacy case-scoped alert and transaction rows,
 repoints dependent SQL and JSON references, and then creates the composite unique indexes.
 
+### End-to-End Flow Summary
+
+```text
+[Synthetic CSVs / Upload] ──► SQLite (FraudCase, Alert, Customer, Transaction)
+[Knowledge PDFs]          ──► PyMuPDF + MiniLM-L6-v2 ──► ChromaDB (Top-3 RAG)
+                                                               │
+[POST /start (202)] ──► LangGraph (9 Nodes + SqliteSaver) ◄────┘
+                              │
+                    [interrupt() at Analyst Review]
+                              │
+          ┌───────────────────┼───────────────────┐
+          ▼                   ▼                   ▼
+       APPROVE             REJECT       REQUEST_MORE_EVIDENCE
+          │                   │                   │
+          └─────────┬─────────┘                   └──► Loops to Policy Retrieval
+                    ▼
+           [Narrative Generation] ──► Final Cited Report (UI + Markdown)
+```
+
 ---
 
 ## 2. Mandatory LangGraph Flow
