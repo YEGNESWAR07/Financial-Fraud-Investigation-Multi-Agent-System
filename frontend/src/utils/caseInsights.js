@@ -205,7 +205,10 @@ export function buildReviewChanges({ decisions = [], findings = [], evidence = [
 
 function markdownTable(headers, rows) {
   if (rows.length === 0) return '_No rows recorded._';
-  const cell = (value) => textOf(value).replace(/\|/g, '\\|').replace(/\r?\n/g, ' ');
+  const cell = (value) => textOf(value)
+    .replace(/\\/g, '\\\\')
+    .replace(/\|/g, '\\|')
+    .replace(/\r?\n/g, ' ');
   return [
     `| ${headers.map(cell).join(' | ')} |`,
     `| ${headers.map(() => '---').join(' | ')} |`,
