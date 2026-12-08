@@ -1,0 +1,407 @@
+transaction_id,case_id,customer_id,transaction_date,amount,currency,transaction_type,channel,counterparty,counterparty_country,description,is_suspicious
+TXN-00001,CASE-001,CUST-001,2026-10-05 10:00:00,9800,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit at Downtown Branch,1
+TXN-00002,CASE-001,CUST-001,2026-10-07 01:00:00,9500,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00003,CASE-001,CUST-001,2026-10-08 12:00:00,8700,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00004,CASE-001,CUST-001,2026-10-09 22:00:00,9200,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit at Downtown Branch,1
+TXN-00005,CASE-001,CUST-001,2026-10-11 15:00:00,7800,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit at Downtown Branch,1
+TXN-00006,CASE-001,CUST-001,2026-10-12 21:00:00,9600,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit at Downtown Branch,1
+TXN-00007,CASE-001,CUST-001,2026-10-14 12:00:00,8400,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00008,CASE-001,CUST-001,2026-10-15 21:00:00,9100,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00009,CASE-001,CUST-001,2026-10-17 15:00:00,7500,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00010,CASE-001,CUST-001,2026-10-19 04:00:00,9700,USD,Cash Deposit,Westend Branch,Self,US,Cash deposit at Westend Branch,1
+TXN-00011,CASE-001,CUST-001,2026-10-20 09:00:00,8900,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00012,CASE-001,CUST-001,2026-10-22 03:00:00,9300,USD,Cash Deposit,Westend Branch,Self,US,Cash deposit at Westend Branch,1
+TXN-00013,CASE-001,CUST-001,2026-10-23 13:00:00,7200,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit at Eastside Branch,1
+TXN-00014,CASE-001,CUST-001,2026-10-25 00:00:00,9400,USD,Cash Deposit,Westend Branch,Self,US,Cash deposit at Westend Branch,1
+TXN-00015,CASE-001,CUST-001,2026-10-08 09:00:00,163.98,USD,Debit Card,POS,Shell Gas,US,Retail purchase,0
+TXN-00016,CASE-001,CUST-001,2026-10-16 17:00:00,129.36,USD,Debit Card,POS,Walmart,US,Retail purchase,0
+TXN-00017,CASE-001,CUST-001,2026-10-28 15:00:00,210.87,USD,Debit Card,POS,Kroger,US,Retail purchase,0
+TXN-00018,CASE-001,CUST-001,2026-10-07 16:00:00,137.95,USD,Debit Card,POS,Target,US,Retail purchase,0
+TXN-00019,CASE-001,CUST-001,2026-10-16 17:00:00,107.69,USD,Debit Card,POS,Walmart,US,Retail purchase,0
+TXN-00020,CASE-001,CUST-001,2026-10-06 18:00:00,118.37,USD,Debit Card,POS,Shell Gas,US,Retail purchase,0
+TXN-00021,CASE-001,CUST-001,2026-10-07 11:00:00,309.95,USD,Debit Card,POS,Kroger,US,Retail purchase,0
+TXN-00022,CASE-001,CUST-001,2026-10-13 15:00:00,240.71,USD,Debit Card,POS,Shell Gas,US,Retail purchase,0
+TXN-00023,CASE-001,CUST-002,2026-10-13 12:00:00,6243.45,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit,1
+TXN-00024,CASE-001,CUST-002,2026-10-10 14:00:00,7222.42,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit,1
+TXN-00025,CASE-001,CUST-002,2026-10-13 13:00:00,6328.09,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit,1
+TXN-00026,CASE-001,CUST-002,2026-10-18 10:00:00,5801.67,USD,Cash Deposit,Downtown Branch,Self,US,Cash deposit,1
+TXN-00027,CASE-001,CUST-002,2026-10-30 13:00:00,92.21,USD,Debit Card,POS,Publix,US,Daily purchase,0
+TXN-00028,CASE-001,CUST-002,2026-10-11 17:00:00,177.75,USD,Debit Card,POS,CVS,US,Daily purchase,0
+TXN-00029,CASE-001,CUST-002,2026-10-11 18:00:00,109.86,USD,Debit Card,POS,Starbucks,US,Daily purchase,0
+TXN-00030,CASE-001,CUST-002,2026-10-19 10:00:00,67.68,USD,Debit Card,POS,Publix,US,Daily purchase,0
+TXN-00031,CASE-001,CUST-002,2026-10-28 16:00:00,117.02,USD,Debit Card,POS,Starbucks,US,Daily purchase,0
+TXN-00032,CASE-001,CUST-003,2026-10-23 15:00:00,5198.2,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit,1
+TXN-00033,CASE-001,CUST-003,2026-10-17 12:00:00,5528.58,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit,1
+TXN-00034,CASE-001,CUST-003,2026-10-12 17:00:00,4141.35,USD,Cash Deposit,Eastside Branch,Self,US,Cash deposit,1
+TXN-00035,CASE-001,CUST-004,2026-10-17 00:00:00,2500,USD,ACH Transfer,Online,Marcus J. Whitfield,US,Payment for services,0
+TXN-00036,CASE-001,CUST-005,2026-10-10 11:00:00,8196.06,USD,Cash Deposit,Downtown Branch,Marcus J. Whitfield,US,Business revenue deposit,1
+TXN-00037,CASE-001,CUST-005,2026-10-20 10:00:00,7346.69,USD,Cash Deposit,Downtown Branch,Marcus J. Whitfield,US,Business revenue deposit,1
+TXN-00038,CASE-001,CUST-005,2026-10-21 13:00:00,9398.77,USD,Cash Deposit,Downtown Branch,Marcus J. Whitfield,US,Business revenue deposit,1
+TXN-00039,CASE-001,CUST-005,2026-10-07 10:00:00,8385.99,USD,Cash Deposit,Downtown Branch,Marcus J. Whitfield,US,Business revenue deposit,1
+TXN-00040,CASE-001,CUST-005,2026-10-24 13:00:00,8690.1,USD,Cash Deposit,Downtown Branch,Marcus J. Whitfield,US,Business revenue deposit,1
+TXN-00041,CASE-001,CUST-005,2026-10-20 10:00:00,2380.5,USD,Check,Branch,Supplier A,US,Business expense,0
+TXN-00042,CASE-001,CUST-005,2026-10-24 09:00:00,4361.45,USD,Check,Branch,Materials Co,US,Business expense,0
+TXN-00043,CASE-001,CUST-005,2026-10-18 11:00:00,3023.05,USD,Check,Branch,Supplier A,US,Business expense,0
+TXN-00044,CASE-001,CUST-005,2026-10-30 13:00:00,4025.01,USD,Check,Branch,Materials Co,US,Business expense,0
+TXN-00045,CASE-002,CUST-006,2026-10-15 12:00:00,9392.38,USD,Wire Transfer In,Online,FastCash Online,US,Inbound wire transfer from unknown sender,1
+TXN-00046,CASE-002,CUST-006,2026-10-17 06:00:00,8371.51,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire to overseas beneficiary,1
+TXN-00047,CASE-002,CUST-006,2026-10-17 08:00:00,12192.61,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire transfer from unknown sender,1
+TXN-00048,CASE-002,CUST-006,2026-10-18 02:00:00,10824.97,USD,Wire Transfer Out,Online,"Beneficiary Sun Wei, Hong Kong",Hong Kong,Outbound wire to overseas beneficiary,1
+TXN-00049,CASE-002,CUST-006,2026-10-19 14:00:00,13647.42,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire transfer from unknown sender,1
+TXN-00050,CASE-002,CUST-006,2026-10-20 09:00:00,12239.84,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire to overseas beneficiary,1
+TXN-00051,CASE-002,CUST-006,2026-10-21 08:00:00,8599.57,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire transfer from unknown sender,1
+TXN-00052,CASE-002,CUST-006,2026-10-22 04:00:00,8156.34,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire to overseas beneficiary,1
+TXN-00053,CASE-002,CUST-006,2026-10-23 14:00:00,8880.32,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire transfer from unknown sender,1
+TXN-00054,CASE-002,CUST-006,2026-10-25 01:00:00,7917.33,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire to overseas beneficiary,1
+TXN-00055,CASE-002,CUST-006,2026-10-25 14:00:00,12246.16,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire transfer from unknown sender,1
+TXN-00056,CASE-002,CUST-006,2026-10-27 01:00:00,11424.06,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire to overseas beneficiary,1
+TXN-00057,CASE-002,CUST-006,2026-10-27 09:00:00,12990.64,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire transfer from unknown sender,1
+TXN-00058,CASE-002,CUST-006,2026-10-29 00:00:00,12022.73,USD,Wire Transfer Out,Online,"Beneficiary Sun Wei, Hong Kong",Hong Kong,Outbound wire to overseas beneficiary,1
+TXN-00059,CASE-002,CUST-006,2026-10-29 12:00:00,11160.4,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire transfer from unknown sender,1
+TXN-00060,CASE-002,CUST-006,2026-10-30 13:00:00,9871.17,USD,Wire Transfer Out,Online,"Beneficiary Oleg K., Cyprus",Cyprus,Outbound wire to overseas beneficiary,1
+TXN-00061,CASE-002,CUST-006,2026-11-02 13:00:00,376.53,USD,ATM Withdrawal,ATM,Self,US,ATM cash withdrawal,0
+TXN-00062,CASE-002,CUST-006,2026-10-16 11:00:00,412.35,USD,ATM Withdrawal,ATM,Self,US,ATM cash withdrawal,0
+TXN-00063,CASE-002,CUST-006,2026-10-17 13:00:00,220.22,USD,ATM Withdrawal,ATM,Self,US,ATM cash withdrawal,0
+TXN-00064,CASE-002,CUST-006,2026-10-17 15:00:00,221.26,USD,ATM Withdrawal,ATM,Self,US,ATM cash withdrawal,0
+TXN-00065,CASE-002,CUST-007,2026-10-16 10:00:00,7670.86,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire from unrelated sender,1
+TXN-00066,CASE-002,CUST-007,2026-10-17 12:00:00,6963.2,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Latvia,Outbound wire forwarded,1
+TXN-00067,CASE-002,CUST-007,2026-10-18 13:00:00,8836.03,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire from unrelated sender,1
+TXN-00068,CASE-002,CUST-007,2026-10-20 10:00:00,7939.12,USD,Wire Transfer Out,Online,"Beneficiary Oleg K., Cyprus",Cyprus,Outbound wire forwarded,1
+TXN-00069,CASE-002,CUST-007,2026-10-20 14:00:00,8586.31,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire from unrelated sender,1
+TXN-00070,CASE-002,CUST-007,2026-10-21 23:00:00,7750.79,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Cyprus,Outbound wire forwarded,1
+TXN-00071,CASE-002,CUST-007,2026-10-22 14:00:00,9920.73,USD,Wire Transfer In,Online,Unknown Sender Alpha,US,Inbound wire from unrelated sender,1
+TXN-00072,CASE-002,CUST-007,2026-10-23 11:00:00,8910.64,USD,Wire Transfer Out,Online,"Beneficiary Sun Wei, Hong Kong",Cyprus,Outbound wire forwarded,1
+TXN-00073,CASE-002,CUST-007,2026-10-24 10:00:00,7149.54,USD,Wire Transfer In,Online,QuickFund Services,US,Inbound wire from unrelated sender,1
+TXN-00074,CASE-002,CUST-007,2026-10-25 20:00:00,6290.26,USD,Wire Transfer Out,Online,"Beneficiary Oleg K., Cyprus",Hong Kong,Outbound wire forwarded,1
+TXN-00075,CASE-002,CUST-007,2026-10-26 12:00:00,7498.84,USD,Wire Transfer In,Online,Unknown Sender Alpha,US,Inbound wire from unrelated sender,1
+TXN-00076,CASE-002,CUST-007,2026-10-27 22:00:00,6948.14,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Cyprus,Outbound wire forwarded,1
+TXN-00077,CASE-002,CUST-008,2026-10-18 15:00:00,7997.13,USD,Wire Transfer In,Online,Unknown Sender Alpha,US,Inbound wire,1
+TXN-00078,CASE-002,CUST-008,2026-10-19 20:00:00,7197.42,USD,Wire Transfer Out,Online,"Beneficiary M. Petrov, Cyprus",Cyprus,Wire forwarded,1
+TXN-00079,CASE-002,CUST-008,2026-10-30 16:00:00,4945.52,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire,1
+TXN-00080,CASE-002,CUST-008,2026-11-01 23:00:00,4450.97,USD,Wire Transfer Out,Online,"Beneficiary M. Petrov, Cyprus",Cyprus,Wire forwarded,1
+TXN-00081,CASE-002,CUST-008,2026-10-25 11:00:00,7458.6,USD,Wire Transfer In,Online,Unknown Sender Alpha,US,Inbound wire,1
+TXN-00082,CASE-002,CUST-008,2026-10-26 21:00:00,6712.74,USD,Wire Transfer Out,Online,"Beneficiary M. Petrov, Cyprus",Cyprus,Wire forwarded,1
+TXN-00083,CASE-002,CUST-009,2026-10-15 14:00:00,7015.09,USD,Wire Transfer In,Online,RewardsPay Ltd,US,Inbound wire from unfamiliar source,1
+TXN-00084,CASE-002,CUST-009,2026-10-16 14:00:00,6383.73,USD,Wire Transfer Out,Online,"Beneficiary Sun Wei, Hong Kong",Hong Kong,Rapid outbound wire,1
+TXN-00085,CASE-002,CUST-009,2026-10-18 14:00:00,11876.14,USD,Wire Transfer In,Online,QuickFund Services,US,Inbound wire from unfamiliar source,1
+TXN-00086,CASE-002,CUST-009,2026-10-20 03:00:00,10807.29,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Hong Kong,Rapid outbound wire,1
+TXN-00087,CASE-002,CUST-009,2026-10-21 10:00:00,8329.29,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire from unfamiliar source,1
+TXN-00088,CASE-002,CUST-009,2026-10-22 03:00:00,7579.65,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Cyprus,Rapid outbound wire,1
+TXN-00089,CASE-002,CUST-009,2026-10-24 13:00:00,7400.16,USD,Wire Transfer In,Online,QuickFund Services,US,Inbound wire from unfamiliar source,1
+TXN-00090,CASE-002,CUST-009,2026-10-25 20:00:00,6734.15,USD,Wire Transfer Out,Online,"Beneficiary Anna M., Latvia",Cyprus,Rapid outbound wire,1
+TXN-00091,CASE-002,CUST-009,2026-10-27 08:00:00,13725.45,USD,Wire Transfer In,Online,Unknown Sender Alpha,US,Inbound wire from unfamiliar source,1
+TXN-00092,CASE-002,CUST-009,2026-10-28 05:00:00,12490.16,USD,Wire Transfer Out,Online,"Beneficiary Oleg K., Cyprus",Cyprus,Rapid outbound wire,1
+TXN-00093,CASE-002,CUST-010,2026-10-27 12:00:00,4211.33,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire,1
+TXN-00094,CASE-002,CUST-010,2026-10-31 12:00:00,4736.76,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire,1
+TXN-00095,CASE-002,CUST-010,2026-10-17 10:00:00,4257.67,USD,Wire Transfer In,Online,Digital Pay Corp,US,Inbound wire,1
+TXN-00096,CASE-002,CUST-011,2026-11-02 17:00:00,195.01,USD,Debit Card,POS,Costco,US,Normal purchase,0
+TXN-00097,CASE-002,CUST-011,2026-10-21 18:00:00,237.56,USD,Debit Card,POS,Amazon,US,Normal purchase,0
+TXN-00098,CASE-002,CUST-011,2026-10-23 14:00:00,108.79,USD,Debit Card,POS,Best Buy,US,Normal purchase,0
+TXN-00099,CASE-002,CUST-011,2026-10-24 15:00:00,149.56,USD,Debit Card,POS,Amazon,US,Normal purchase,0
+TXN-00100,CASE-002,CUST-011,2026-10-15 15:00:00,216.66,USD,Debit Card,POS,Best Buy,US,Normal purchase,0
+TXN-00101,CASE-002,CUST-011,2026-10-20 00:00:00,2000,USD,Wire Transfer Out,Online,Yuki Tanaka,US,Personal loan repayment,0
+TXN-00102,CASE-003,CUST-012,2026-10-20 08:00:00,129523.89,USD,Wire Transfer In,Online,Pacific Rim Holdings Ltd,Panama,Inbound wire from shell entity,1
+TXN-00103,CASE-003,CUST-012,2026-10-21 08:00:00,120191.36,USD,Wire Transfer Out,Online,"Metro Commercial Bank, New York",Cayman Islands,Outbound wire to correspondent bank,1
+TXN-00104,CASE-003,CUST-012,2026-10-21 21:00:00,168038.52,USD,Wire Transfer In,Online,Pacific Rim Holdings Ltd,BVI,Inbound wire from shell entity,1
+TXN-00105,CASE-003,CUST-012,2026-10-23 15:00:00,161688.75,USD,Wire Transfer Out,Online,"First National Bank, Cayman Islands",BVI,Outbound wire to correspondent bank,1
+TXN-00106,CASE-003,CUST-012,2026-10-23 14:00:00,192098.3,USD,Wire Transfer In,Online,Crescent Bay Ventures,Cayman Islands,Inbound wire from shell entity,1
+TXN-00107,CASE-003,CUST-012,2026-10-24 06:00:00,179778.64,USD,Wire Transfer Out,Online,"First National Bank, Cayman Islands",BVI,Outbound wire to correspondent bank,1
+TXN-00108,CASE-003,CUST-012,2026-10-25 00:00:00,140208.23,USD,Wire Transfer In,Online,Emerald Star Enterprises,Panama,Inbound wire from shell entity,1
+TXN-00109,CASE-003,CUST-012,2026-10-25 21:00:00,135028.48,USD,Wire Transfer Out,Online,"Zurich Handelsbank, Switzerland",BVI,Outbound wire to correspondent bank,1
+TXN-00110,CASE-003,CUST-012,2026-10-26 13:00:00,230878.67,USD,Wire Transfer In,Online,Crescent Bay Ventures,BVI,Inbound wire from shell entity,1
+TXN-00111,CASE-003,CUST-012,2026-10-27 13:00:00,224949.75,USD,Wire Transfer Out,Online,"First National Bank, Cayman Islands",Cayman Islands,Outbound wire to correspondent bank,1
+TXN-00112,CASE-003,CUST-012,2026-10-28 01:00:00,175064.85,USD,Wire Transfer In,Online,Emerald Star Enterprises,Cayman Islands,Inbound wire from shell entity,1
+TXN-00113,CASE-003,CUST-012,2026-10-28 09:00:00,164563.3,USD,Wire Transfer Out,Online,"Zurich Handelsbank, Switzerland",BVI,Outbound wire to correspondent bank,1
+TXN-00114,CASE-003,CUST-012,2026-10-29 10:00:00,141005.66,USD,Wire Transfer In,Online,Emerald Star Enterprises,Panama,Inbound wire from shell entity,1
+TXN-00115,CASE-003,CUST-012,2026-10-30 21:00:00,134470.67,USD,Wire Transfer Out,Online,"First National Bank, Cayman Islands",Cayman Islands,Outbound wire to correspondent bank,1
+TXN-00116,CASE-003,CUST-012,2026-10-24 14:00:00,15720.56,USD,Internal Transfer,Online,Raymond A. Fischer,US,Transfer to company director personal account,1
+TXN-00117,CASE-003,CUST-012,2026-10-27 14:00:00,26050.5,USD,Internal Transfer,Online,Raymond A. Fischer,US,Transfer to company director personal account,1
+TXN-00118,CASE-003,CUST-012,2026-10-28 11:00:00,15836.58,USD,Internal Transfer,Online,Raymond A. Fischer,US,Transfer to company director personal account,1
+TXN-00119,CASE-003,CUST-012,2026-10-27 16:00:00,34443.93,USD,Internal Transfer,Online,Raymond A. Fischer,US,Transfer to company director personal account,1
+TXN-00120,CASE-003,CUST-013,2026-10-23 15:00:00,4100.77,USD,Debit Card,POS,Louis Vuitton,US,Luxury purchase,1
+TXN-00121,CASE-003,CUST-013,2026-11-02 11:00:00,5536.79,USD,Debit Card,POS,Tiffany & Co,US,Luxury purchase,1
+TXN-00122,CASE-003,CUST-013,2026-10-29 19:00:00,9494.78,USD,Debit Card,POS,Louis Vuitton,US,Luxury purchase,1
+TXN-00123,CASE-003,CUST-013,2026-10-25 12:00:00,10814.16,USD,Debit Card,POS,Rolex Boutique,US,Luxury purchase,1
+TXN-00124,CASE-003,CUST-013,2026-10-25 15:00:00,9823.86,USD,Debit Card,POS,Four Seasons Hotel,US,Luxury purchase,1
+TXN-00125,CASE-003,CUST-013,2026-11-04 20:00:00,10640.64,USD,Debit Card,POS,Louis Vuitton,US,Luxury purchase,1
+TXN-00126,CASE-003,CUST-014,2026-10-25 11:00:00,71494.98,USD,Wire Transfer In,Online,Global Trade Dynamics Inc.,US,Payment for logistics services,1
+TXN-00127,CASE-003,CUST-014,2026-10-26 02:00:00,67920.23,USD,Wire Transfer Out,Online,"Island Trust Bank, BVI",Cayman Islands,Forwarded to offshore account,1
+TXN-00128,CASE-003,CUST-014,2026-10-28 12:00:00,47982.91,USD,Wire Transfer In,Online,Global Trade Dynamics Inc.,US,Payment for logistics services,1
+TXN-00129,CASE-003,CUST-014,2026-10-29 14:00:00,45583.76,USD,Wire Transfer Out,Online,"Metro Commercial Bank, New York",Switzerland,Forwarded to offshore account,1
+TXN-00130,CASE-003,CUST-014,2026-10-24 12:00:00,40946.58,USD,Wire Transfer In,Online,Global Trade Dynamics Inc.,US,Payment for logistics services,1
+TXN-00131,CASE-003,CUST-014,2026-10-25 06:00:00,38899.25,USD,Wire Transfer Out,Online,"Island Trust Bank, BVI",Switzerland,Forwarded to offshore account,1
+TXN-00132,CASE-003,CUST-014,2026-10-25 10:00:00,78675.56,USD,Wire Transfer In,Online,Global Trade Dynamics Inc.,US,Payment for logistics services,1
+TXN-00133,CASE-003,CUST-014,2026-10-26 06:00:00,74741.78,USD,Wire Transfer Out,Online,"Metro Commercial Bank, New York",Switzerland,Forwarded to offshore account,1
+TXN-00134,CASE-003,CUST-015,2026-11-01 17:00:00,8311.5,USD,ACH Transfer,Online,Global Trade Dynamics Inc.,US,Consulting fee payment,0
+TXN-00135,CASE-003,CUST-015,2026-10-22 10:00:00,13770.38,USD,ACH Transfer,Online,Global Trade Dynamics Inc.,US,Consulting fee payment,0
+TXN-00136,CASE-003,CUST-015,2026-10-26 11:00:00,10805.9,USD,ACH Transfer,Online,Global Trade Dynamics Inc.,US,Consulting fee payment,0
+TXN-00137,CASE-003,CUST-016,2026-10-24 08:00:00,166260.38,USD,Wire Transfer Out,Online,Global Trade Dynamics Inc.,US,Investment capital transfer,1
+TXN-00138,CASE-003,CUST-016,2026-10-26 10:00:00,259281.76,USD,Wire Transfer Out,Online,Global Trade Dynamics Inc.,US,Investment capital transfer,1
+TXN-00139,CASE-003,CUST-016,2026-10-25 11:00:00,240931.33,USD,Wire Transfer Out,Online,Global Trade Dynamics Inc.,US,Investment capital transfer,1
+TXN-00140,CASE-004,CUST-017,2026-10-10 16:00:00,33481.84,USD,Wire Transfer Out,Online,Beneficiary in Syria,Syria,International wire - invoice #4114,1
+TXN-00141,CASE-004,CUST-017,2026-10-13 00:00:00,44807.48,USD,Wire Transfer Out,Online,Beneficiary in Iran,Iran,International wire - invoice #1027,1
+TXN-00142,CASE-004,CUST-017,2026-10-15 16:00:00,44040.0,USD,Wire Transfer Out,Online,Beneficiary in Afghanistan,Afghanistan,International wire - invoice #4228,1
+TXN-00143,CASE-004,CUST-017,2026-10-18 01:00:00,22449.08,USD,Wire Transfer Out,Online,Beneficiary in UAE,UAE,International wire - invoice #6409,1
+TXN-00144,CASE-004,CUST-017,2026-10-20 13:00:00,45191.4,USD,Wire Transfer Out,Online,Beneficiary in Syria,Syria,International wire - invoice #5920,1
+TXN-00145,CASE-004,CUST-017,2026-10-23 04:00:00,43341.25,USD,Wire Transfer Out,Online,Beneficiary in Yemen,Yemen,International wire - invoice #6344,1
+TXN-00146,CASE-004,CUST-017,2026-10-25 14:00:00,39404.44,USD,Wire Transfer Out,Online,Beneficiary in Yemen,Yemen,International wire - invoice #4143,1
+TXN-00147,CASE-004,CUST-017,2026-10-28 02:00:00,43706.13,USD,Wire Transfer Out,Online,Beneficiary in UAE,UAE,International wire - invoice #3851,1
+TXN-00148,CASE-004,CUST-017,2026-10-30 12:00:00,39177.8,USD,Wire Transfer Out,Online,Beneficiary in UAE,UAE,International wire - invoice #1006,1
+TXN-00149,CASE-004,CUST-017,2026-11-02 00:00:00,27356.39,USD,Wire Transfer Out,Online,Beneficiary in Yemen,Yemen,International wire - invoice #6279,1
+TXN-00150,CASE-004,CUST-017,2026-11-04 15:00:00,35475.59,USD,Wire Transfer Out,Online,Beneficiary in Pakistan,Pakistan,International wire - invoice #4501,1
+TXN-00151,CASE-004,CUST-017,2026-10-27 12:00:00,25874.71,USD,Internal Transfer,Online,Farsi Trading Company,US,Transfer from business account,1
+TXN-00152,CASE-004,CUST-017,2026-11-03 10:00:00,23177.01,USD,Internal Transfer,Online,Farsi Trading Company,US,Transfer from business account,1
+TXN-00153,CASE-004,CUST-017,2026-10-20 13:00:00,23277.08,USD,Internal Transfer,Online,Farsi Trading Company,US,Transfer from business account,1
+TXN-00154,CASE-004,CUST-017,2026-10-30 11:00:00,11867.74,USD,Internal Transfer,Online,Farsi Trading Company,US,Transfer from business account,1
+TXN-00155,CASE-004,CUST-017,2026-11-03 11:00:00,278.93,USD,Debit Card,POS,Shell Gas,US,Personal expense,0
+TXN-00156,CASE-004,CUST-017,2026-11-04 11:00:00,84.52,USD,Debit Card,POS,Whole Foods,US,Personal expense,0
+TXN-00157,CASE-004,CUST-017,2026-10-17 15:00:00,256.17,USD,Debit Card,POS,Whole Foods,US,Personal expense,0
+TXN-00158,CASE-004,CUST-017,2026-10-24 14:00:00,357.87,USD,Debit Card,POS,Shell Gas,US,Personal expense,0
+TXN-00159,CASE-004,CUST-017,2026-11-01 19:00:00,172.07,USD,Debit Card,POS,Netflix,US,Personal expense,0
+TXN-00160,CASE-004,CUST-017,2026-10-17 10:00:00,272.74,USD,Debit Card,POS,Whole Foods,US,Personal expense,0
+TXN-00161,CASE-004,CUST-018,2026-11-03 09:00:00,61136.82,USD,Wire Transfer In,Online,Dubai Textile Imports,UAE,Inbound payment for goods,1
+TXN-00162,CASE-004,CUST-018,2026-11-06 05:00:00,51966.3,USD,Wire Transfer Out,Online,Beneficiary in Yemen,Myanmar,Payment to supplier - no matching purchase order,1
+TXN-00163,CASE-004,CUST-018,2026-10-11 16:00:00,39967.93,USD,Wire Transfer In,Online,Dubai Textile Imports,Pakistan,Inbound payment for goods,1
+TXN-00164,CASE-004,CUST-018,2026-10-13 00:00:00,33972.74,USD,Wire Transfer Out,Online,Beneficiary in Myanmar,Yemen,Payment to supplier - no matching purchase order,1
+TXN-00165,CASE-004,CUST-018,2026-10-27 13:00:00,68001.58,USD,Wire Transfer In,Online,Karachi Fabrics Ltd,Turkey,Inbound payment for goods,1
+TXN-00166,CASE-004,CUST-018,2026-10-30 11:00:00,57801.34,USD,Wire Transfer Out,Online,Beneficiary in Yemen,Myanmar,Payment to supplier - no matching purchase order,1
+TXN-00167,CASE-004,CUST-018,2026-10-27 15:00:00,65888.32,USD,Wire Transfer In,Online,Istanbul Commerce Group,Pakistan,Inbound payment for goods,1
+TXN-00168,CASE-004,CUST-018,2026-10-29 19:00:00,56005.07,USD,Wire Transfer Out,Online,Beneficiary in North Korea,Syria,Payment to supplier - no matching purchase order,1
+TXN-00169,CASE-004,CUST-018,2026-10-30 12:00:00,60632.55,USD,Wire Transfer In,Online,Istanbul Commerce Group,Pakistan,Inbound payment for goods,1
+TXN-00170,CASE-004,CUST-018,2026-11-02 04:00:00,51537.67,USD,Wire Transfer Out,Online,Beneficiary in Syria,North Korea,Payment to supplier - no matching purchase order,1
+TXN-00171,CASE-004,CUST-018,2026-10-24 09:00:00,58541.79,USD,Wire Transfer In,Online,Dubai Textile Imports,Pakistan,Inbound payment for goods,1
+TXN-00172,CASE-004,CUST-018,2026-10-26 06:00:00,49760.52,USD,Wire Transfer Out,Online,Beneficiary in North Korea,Yemen,Payment to supplier - no matching purchase order,1
+TXN-00173,CASE-004,CUST-019,2026-10-17 12:00:00,1603.32,USD,Wire Transfer Out,Online,"Family member, India",India,Family remittance,0
+TXN-00174,CASE-004,CUST-019,2026-10-27 12:00:00,3825.68,USD,Wire Transfer Out,Online,"Family member, India",India,Family remittance,0
+TXN-00175,CASE-004,CUST-019,2026-10-17 16:00:00,2630.4,USD,Wire Transfer Out,Online,"Family member, India",India,Family remittance,0
+TXN-00176,CASE-004,CUST-019,2026-10-27 15:00:00,153.94,USD,Debit Card,POS,Target,US,Normal purchase,0
+TXN-00177,CASE-004,CUST-019,2026-11-05 14:00:00,147.37,USD,Debit Card,POS,Zara,US,Normal purchase,0
+TXN-00178,CASE-004,CUST-019,2026-11-01 08:00:00,264.18,USD,Debit Card,POS,Zara,US,Normal purchase,0
+TXN-00179,CASE-004,CUST-019,2026-10-22 15:00:00,51.47,USD,Debit Card,POS,Trader Joe's,US,Normal purchase,0
+TXN-00180,CASE-004,CUST-019,2026-10-19 20:00:00,147.5,USD,Debit Card,POS,Trader Joe's,US,Normal purchase,0
+TXN-00181,CASE-004,CUST-020,2026-10-30 12:00:00,42088.03,USD,Wire Transfer In,Online,Farsi Trading Company,US,Commission payment,1
+TXN-00182,CASE-004,CUST-020,2026-10-31 17:00:00,35254.26,USD,Wire Transfer Out,Online,Beneficiary in Russia,Russia,Transfer to Russian bank account,1
+TXN-00183,CASE-004,CUST-020,2026-10-13 15:00:00,36764.53,USD,Wire Transfer In,Online,Farsi Trading Company,US,Commission payment,1
+TXN-00184,CASE-004,CUST-020,2026-10-15 04:00:00,45346.35,USD,Wire Transfer Out,Online,Beneficiary in Russia,Russia,Transfer to Russian bank account,1
+TXN-00185,CASE-004,CUST-020,2026-10-27 11:00:00,59325.27,USD,Wire Transfer In,Online,Farsi Trading Company,US,Commission payment,1
+TXN-00186,CASE-004,CUST-020,2026-10-29 09:00:00,20943.83,USD,Wire Transfer Out,Online,Beneficiary in Russia,Russia,Transfer to Russian bank account,1
+TXN-00187,CASE-004,CUST-020,2026-10-25 09:00:00,27938.16,USD,Wire Transfer In,Online,Farsi Trading Company,US,Commission payment,1
+TXN-00188,CASE-004,CUST-020,2026-10-27 00:00:00,24749.48,USD,Wire Transfer Out,Online,Beneficiary in Russia,Russia,Transfer to Russian bank account,1
+TXN-00189,CASE-004,CUST-021,2026-10-24 11:00:00,16508.54,USD,Wire Transfer Out,Online,"Fish Market, Thailand",Thailand,Legitimate trade payment,0
+TXN-00190,CASE-004,CUST-021,2026-10-16 16:00:00,24805.37,USD,Wire Transfer Out,Online,"Fish Market, Thailand",Thailand,Legitimate trade payment,0
+TXN-00191,CASE-004,CUST-021,2026-11-03 15:00:00,22568.15,USD,Wire Transfer Out,Online,"Seafood Supplier, Vietnam",Thailand,Legitimate trade payment,0
+TXN-00192,CASE-004,CUST-021,2026-10-10 17:00:00,16562.57,USD,Wire Transfer Out,Online,"Fish Market, Thailand",Vietnam,Legitimate trade payment,0
+TXN-00193,CASE-004,CUST-022,2026-10-30 09:00:00,201.87,USD,Debit Card,POS,Barnes & Noble,US,Normal purchase,0
+TXN-00194,CASE-004,CUST-022,2026-11-03 08:00:00,238.91,USD,Debit Card,POS,Starbucks,US,Normal purchase,0
+TXN-00195,CASE-004,CUST-022,2026-11-05 08:00:00,166.69,USD,Debit Card,POS,Starbucks,US,Normal purchase,0
+TXN-00196,CASE-004,CUST-022,2026-10-14 15:00:00,177.28,USD,Debit Card,POS,Starbucks,US,Normal purchase,0
+TXN-00197,CASE-004,CUST-022,2026-10-24 19:00:00,86.37,USD,Debit Card,POS,Amazon,US,Normal purchase,0
+TXN-00198,CASE-004,CUST-022,2026-10-25 00:00:00,3000,USD,Wire Transfer Out,Online,"Family member, Morocco",Morocco,Family support,0
+TXN-00199,CASE-005,CUST-023,2026-02-07 17:00:00,262.54,USD,Credit Card,POS,Walmart,US,Regular purchase - building credit history,0
+TXN-00200,CASE-005,CUST-023,2026-02-26 10:00:00,387.65,USD,Credit Card,POS,Walmart,US,Regular purchase - building credit history,0
+TXN-00201,CASE-005,CUST-023,2026-02-20 08:00:00,375.11,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00202,CASE-005,CUST-023,2026-03-01 10:00:00,606.41,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00203,CASE-005,CUST-023,2026-03-16 14:00:00,379.51,USD,Credit Card,POS,Target,US,Regular purchase - building credit history,0
+TXN-00204,CASE-005,CUST-023,2026-03-06 17:00:00,291.72,USD,Credit Card,POS,Target,US,Regular purchase - building credit history,0
+TXN-00205,CASE-005,CUST-023,2026-03-07 19:00:00,320.37,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00206,CASE-005,CUST-023,2026-03-31 10:00:00,683.32,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00207,CASE-005,CUST-023,2026-04-21 20:00:00,64.37,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00208,CASE-005,CUST-023,2026-04-16 18:00:00,179.7,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00209,CASE-005,CUST-023,2026-04-23 13:00:00,54.43,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00210,CASE-005,CUST-023,2026-04-30 10:00:00,693.4,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00211,CASE-005,CUST-023,2026-05-06 14:00:00,386.28,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00212,CASE-005,CUST-023,2026-05-25 10:00:00,202.42,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00213,CASE-005,CUST-023,2026-05-23 12:00:00,265.57,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00214,CASE-005,CUST-023,2026-05-30 10:00:00,664.78,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00215,CASE-005,CUST-023,2026-06-16 14:00:00,339.01,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00216,CASE-005,CUST-023,2026-06-10 13:00:00,348.1,USD,Credit Card,POS,Walmart,US,Regular purchase - building credit history,0
+TXN-00217,CASE-005,CUST-023,2026-06-10 15:00:00,135.35,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00218,CASE-005,CUST-023,2026-06-29 10:00:00,541.91,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00219,CASE-005,CUST-023,2026-07-23 14:00:00,167.74,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00220,CASE-005,CUST-023,2026-07-12 10:00:00,220.64,USD,Credit Card,POS,Amazon,US,Regular purchase - building credit history,0
+TXN-00221,CASE-005,CUST-023,2026-07-10 13:00:00,147.88,USD,Credit Card,POS,Home Depot,US,Regular purchase - building credit history,0
+TXN-00222,CASE-005,CUST-023,2026-07-29 10:00:00,620.71,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00223,CASE-005,CUST-023,2026-08-09 16:00:00,53.55,USD,Credit Card,POS,Target,US,Regular purchase - building credit history,0
+TXN-00224,CASE-005,CUST-023,2026-08-03 11:00:00,302.03,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00225,CASE-005,CUST-023,2026-08-18 20:00:00,134.11,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00226,CASE-005,CUST-023,2026-08-28 10:00:00,587.54,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00227,CASE-005,CUST-023,2026-09-15 15:00:00,327.53,USD,Credit Card,POS,Walmart,US,Regular purchase - building credit history,0
+TXN-00228,CASE-005,CUST-023,2026-09-09 11:00:00,191.54,USD,Credit Card,POS,Target,US,Regular purchase - building credit history,0
+TXN-00229,CASE-005,CUST-023,2026-09-09 18:00:00,253.54,USD,Credit Card,POS,Best Buy,US,Regular purchase - building credit history,0
+TXN-00230,CASE-005,CUST-023,2026-09-27 10:00:00,532.08,USD,ACH Transfer,Online,Credit Card Payment,US,On-time credit card payment,0
+TXN-00231,CASE-005,CUST-023,2026-10-15 13:00:00,4553.02,USD,Credit Card,Online,Jewelry Store,US,High-value purchase - bust-out phase,1
+TXN-00232,CASE-005,CUST-023,2026-10-16 19:00:00,4722.47,USD,Credit Card,Online,Jewelry Store,US,High-value purchase - bust-out phase,1
+TXN-00233,CASE-005,CUST-023,2026-10-17 11:00:00,2723.94,USD,Credit Card,POS,Jewelry Store,US,High-value purchase - bust-out phase,1
+TXN-00234,CASE-005,CUST-023,2026-10-18 09:00:00,6457.29,USD,Credit Card,POS,Gift Card Kiosk,US,High-value purchase - bust-out phase,1
+TXN-00235,CASE-005,CUST-023,2026-10-19 11:00:00,6431.63,USD,Credit Card,Online,Crypto Exchange,US,High-value purchase - bust-out phase,1
+TXN-00236,CASE-005,CUST-023,2026-10-20 20:00:00,5147.82,USD,Credit Card,Online,Electronics Store,US,High-value purchase - bust-out phase,1
+TXN-00237,CASE-005,CUST-023,2026-10-21 21:00:00,3164.71,USD,Credit Card,POS,Jewelry Store,US,High-value purchase - bust-out phase,1
+TXN-00238,CASE-005,CUST-023,2026-10-22 10:00:00,3813.61,USD,Credit Card,POS,Jewelry Store,US,High-value purchase - bust-out phase,1
+TXN-00239,CASE-005,CUST-023,2026-10-23 08:00:00,7845.77,USD,Credit Card,Online,Gift Card Kiosk,US,High-value purchase - bust-out phase,1
+TXN-00240,CASE-005,CUST-023,2026-10-24 18:00:00,7210.77,USD,Credit Card,Online,Electronics Store,US,High-value purchase - bust-out phase,1
+TXN-00241,CASE-005,CUST-023,2026-10-20 19:00:00,3568.68,USD,Cash Advance,ATM,Self,US,Cash advance at max limit,1
+TXN-00242,CASE-005,CUST-023,2026-10-27 17:00:00,3681.41,USD,Cash Advance,ATM,Self,US,Cash advance at max limit,1
+TXN-00243,CASE-005,CUST-023,2026-10-20 14:00:00,4882.13,USD,Cash Advance,ATM,Self,US,Cash advance at max limit,1
+TXN-00244,CASE-005,CUST-023,2026-10-27 11:00:00,4644.23,USD,Cash Advance,ATM,Self,US,Cash advance at max limit,1
+TXN-00245,CASE-005,CUST-024,2026-07-12 15:00:00,129.63,USD,Credit Card,POS,Nike,US,Normal purchase - building history,0
+TXN-00246,CASE-005,CUST-024,2026-09-23 08:00:00,160.69,USD,Credit Card,POS,Nike,US,Normal purchase - building history,0
+TXN-00247,CASE-005,CUST-024,2026-06-17 09:00:00,497.57,USD,Credit Card,POS,Amazon,US,Normal purchase - building history,0
+TXN-00248,CASE-005,CUST-024,2026-08-21 20:00:00,266.47,USD,Credit Card,POS,Nike,US,Normal purchase - building history,0
+TXN-00249,CASE-005,CUST-024,2026-09-06 11:00:00,410.28,USD,Credit Card,POS,Costco,US,Normal purchase - building history,0
+TXN-00250,CASE-005,CUST-024,2026-10-24 22:00:00,4770.88,USD,Credit Card,Online,Crypto Exchange,US,Bust-out spending,1
+TXN-00251,CASE-005,CUST-024,2026-10-23 12:00:00,5274.52,USD,Credit Card,Online,Gift Cards,US,Bust-out spending,1
+TXN-00252,CASE-005,CUST-024,2026-10-26 19:00:00,3396.93,USD,Credit Card,Online,Gift Cards,US,Bust-out spending,1
+TXN-00253,CASE-005,CUST-024,2026-10-27 11:00:00,4058.58,USD,Credit Card,Online,Gift Cards,US,Bust-out spending,1
+TXN-00254,CASE-005,CUST-024,2026-10-19 11:00:00,3695.25,USD,Credit Card,Online,Gift Cards,US,Bust-out spending,1
+TXN-00255,CASE-005,CUST-024,2026-10-19 08:00:00,4634.07,USD,Credit Card,Online,Crypto Exchange,US,Bust-out spending,1
+TXN-00256,CASE-005,CUST-025,2026-10-24 16:00:00,7912.59,USD,ACH Transfer,Online,Jordan M. Calloway,US,Personal to business transfer,1
+TXN-00257,CASE-005,CUST-025,2026-10-18 13:00:00,12069.56,USD,ACH Transfer,Online,Jordan M. Calloway,US,Personal to business transfer,1
+TXN-00258,CASE-005,CUST-025,2026-10-22 10:00:00,11873.85,USD,ACH Transfer,Online,Jordan M. Calloway,US,Personal to business transfer,1
+TXN-00259,CASE-005,CUST-025,2026-10-19 12:00:00,9251.39,USD,ACH Transfer,Online,Jordan M. Calloway,US,Personal to business transfer,1
+TXN-00260,CASE-005,CUST-025,2026-10-26 12:00:00,9181.08,USD,Wire Transfer Out,Online,Quick Cash Services,US,Business payment to unknown entity,1
+TXN-00261,CASE-005,CUST-025,2026-10-20 10:00:00,4477.1,USD,Wire Transfer Out,Online,Quick Cash Services,US,Business payment to unknown entity,1
+TXN-00262,CASE-005,CUST-025,2026-10-27 13:00:00,7513.23,USD,Wire Transfer Out,Online,Quick Cash Services,US,Business payment to unknown entity,1
+TXN-00263,CASE-005,CUST-026,2026-08-28 12:00:00,268.93,USD,Debit Card,POS,McDonald's,US,Small purchase,0
+TXN-00264,CASE-005,CUST-026,2026-08-04 16:00:00,213.32,USD,Debit Card,POS,Gas Station,US,Small purchase,0
+TXN-00265,CASE-005,CUST-026,2026-08-16 08:00:00,320.14,USD,Debit Card,POS,Dollar General,US,Small purchase,0
+TXN-00266,CASE-005,CUST-026,2026-07-12 17:00:00,147.6,USD,Debit Card,POS,Gas Station,US,Small purchase,0
+TXN-00267,CASE-005,CUST-026,2026-10-23 18:00:00,4507.88,USD,Credit Card,Online,Gift Cards,US,Bust-out purchase,1
+TXN-00268,CASE-005,CUST-026,2026-10-29 17:00:00,4852.36,USD,Credit Card,Online,Gift Cards,US,Bust-out purchase,1
+TXN-00269,CASE-005,CUST-026,2026-10-30 12:00:00,3728.74,USD,Credit Card,Online,Gift Cards,US,Bust-out purchase,1
+TXN-00270,CASE-005,CUST-027,2026-03-04 11:00:00,1205.75,USD,ACH Transfer,Online,Jordan M. Calloway,US,Credit repair service fee,1
+TXN-00271,CASE-005,CUST-027,2026-02-25 16:00:00,1874.11,USD,ACH Transfer,Online,Jordan M. Calloway,US,Credit repair service fee,1
+TXN-00272,CASE-005,CUST-027,2026-01-26 15:00:00,1452.18,USD,ACH Transfer,Online,Jordan M. Calloway,US,Credit repair service fee,1
+TXN-00273,CASE-005,CUST-028,2026-06-06 09:00:00,156.9,USD,Debit Card,POS,Costco,US,Normal purchase,0
+TXN-00274,CASE-005,CUST-028,2026-04-27 13:00:00,210.94,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00275,CASE-005,CUST-028,2026-04-26 14:00:00,217.29,USD,Debit Card,POS,Target,US,Normal purchase,0
+TXN-00276,CASE-005,CUST-028,2026-07-20 14:00:00,249.66,USD,Debit Card,POS,Publix,US,Normal purchase,0
+TXN-00277,CASE-005,CUST-028,2026-05-28 09:00:00,114.92,USD,Debit Card,POS,Target,US,Normal purchase,0
+TXN-00278,CASE-005,CUST-028,2026-03-02 20:00:00,139.13,USD,Debit Card,POS,Publix,US,Normal purchase,0
+TXN-00279,CASE-005,CUST-028,2026-07-19 16:00:00,154.73,USD,Debit Card,POS,Publix,US,Normal purchase,0
+TXN-00280,CASE-005,CUST-028,2026-03-21 16:00:00,127.68,USD,Debit Card,POS,Costco,US,Normal purchase,0
+TXN-00281,CASE-001,CUST-004,2026-10-25 15:00:00,196.0,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00282,CASE-001,CUST-004,2026-10-13 16:00:00,54.48,USD,Debit Card,POS,Dollar Tree,US,Normal purchase,0
+TXN-00283,CASE-001,CUST-004,2026-10-19 19:00:00,134.06,USD,Debit Card,POS,Publix,US,Normal purchase,0
+TXN-00284,CASE-001,CUST-004,2026-10-25 17:00:00,204.85,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00285,CASE-001,CUST-004,2026-10-14 16:00:00,28.08,USD,Debit Card,POS,Shell Gas,US,Normal purchase,0
+TXN-00286,CASE-001,CUST-004,2026-10-07 11:00:00,248.26,USD,Debit Card,POS,Publix,US,Normal purchase,0
+TXN-00287,CASE-002,CUST-010,2026-10-29 09:00:00,123.63,USD,Debit Card,POS,Subway,US,Normal expense,0
+TXN-00288,CASE-002,CUST-010,2026-10-30 19:00:00,66.7,USD,Debit Card,POS,CVS,US,Normal expense,0
+TXN-00289,CASE-002,CUST-010,2026-10-23 14:00:00,153.56,USD,Debit Card,POS,Dollar General,US,Normal expense,0
+TXN-00290,CASE-002,CUST-010,2026-10-22 15:00:00,108.2,USD,Debit Card,POS,Dollar General,US,Normal expense,0
+TXN-00291,CASE-002,CUST-010,2026-10-21 17:00:00,101.32,USD,Debit Card,POS,Subway,US,Normal expense,0
+TXN-00292,CASE-003,CUST-015,2026-10-22 12:00:00,279.53,USD,Debit Card,POS,Target,US,Personal spending,0
+TXN-00293,CASE-003,CUST-015,2026-10-30 20:00:00,197.4,USD,Debit Card,POS,Trader Joe's,US,Personal spending,0
+TXN-00294,CASE-003,CUST-015,2026-10-29 19:00:00,132.55,USD,Debit Card,POS,Target,US,Personal spending,0
+TXN-00295,CASE-003,CUST-015,2026-10-24 15:00:00,206.96,USD,Debit Card,POS,Amazon,US,Personal spending,0
+TXN-00296,CASE-003,CUST-015,2026-10-30 16:00:00,276.49,USD,Debit Card,POS,Target,US,Personal spending,0
+TXN-00297,CASE-004,CUST-021,2026-10-24 14:00:00,7087.21,USD,ACH Transfer,Online,Cold Storage LLC,US,Normal business expense,0
+TXN-00298,CASE-004,CUST-021,2026-10-17 15:00:00,2634.94,USD,ACH Transfer,Online,Customs Broker Inc,US,Normal business expense,0
+TXN-00299,CASE-004,CUST-021,2026-10-11 14:00:00,6212.94,USD,ACH Transfer,Online,Cold Storage LLC,US,Normal business expense,0
+TXN-00300,CASE-004,CUST-021,2026-11-04 15:00:00,3702.55,USD,ACH Transfer,Online,Cold Storage LLC,US,Normal business expense,0
+TXN-00301,CASE-001,CUST-029,2026-10-30 18:00:00,294.82,USD,Debit Card,POS,Gym Membership,US,Normal household expense,0
+TXN-00302,CASE-001,CUST-029,2026-11-04 08:00:00,64.09,USD,Debit Card,POS,Netflix,US,Normal household expense,0
+TXN-00303,CASE-001,CUST-029,2026-11-01 09:00:00,266.03,USD,Debit Card,POS,Gym Membership,US,Normal household expense,0
+TXN-00304,CASE-001,CUST-029,2026-10-08 16:00:00,275.82,USD,Debit Card,POS,Kroger,US,Normal household expense,0
+TXN-00305,CASE-001,CUST-029,2026-10-28 10:00:00,140.69,USD,Debit Card,POS,BP Gas,US,Normal household expense,0
+TXN-00306,CASE-001,CUST-029,2026-10-07 15:00:00,241.01,USD,Debit Card,POS,Netflix,US,Normal household expense,0
+TXN-00307,CASE-004,CUST-030,2026-10-20 17:00:00,180.86,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00308,CASE-004,CUST-030,2026-11-06 13:00:00,216.78,USD,Debit Card,POS,Spotify,US,Normal purchase,0
+TXN-00309,CASE-004,CUST-030,2026-10-20 18:00:00,186.71,USD,Debit Card,POS,Spotify,US,Normal purchase,0
+TXN-00310,CASE-004,CUST-030,2026-11-06 16:00:00,33.08,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00311,CASE-004,CUST-030,2026-10-17 18:00:00,178.99,USD,Debit Card,POS,Amazon,US,Normal purchase,0
+TXN-00312,CASE-004,CUST-030,2026-10-17 19:00:00,45.34,USD,Debit Card,POS,Walgreens,US,Normal purchase,0
+TXN-00313,CASE-001,CUST-031,2026-10-29 18:00:00,132.62,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00314,CASE-001,CUST-031,2026-10-19 10:00:00,131.04,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00315,CASE-001,CUST-031,2026-10-06 13:00:00,147.38,USD,Debit Card,POS,AARP,US,Routine customer activity - no alert,0
+TXN-00316,CASE-001,CUST-031,2026-10-16 13:00:00,88.91,USD,Debit Card,POS,CVS,US,Routine customer activity - no alert,0
+TXN-00317,CASE-001,CUST-031,2026-10-21 14:00:00,110.55,USD,Debit Card,POS,CVS,US,Routine customer activity - no alert,0
+TXN-00318,CASE-001,CUST-032,2026-10-10 10:00:00,1092.18,USD,ACH Transfer,Online,Utility Payment,US,Routine customer activity - no alert,0
+TXN-00319,CASE-001,CUST-032,2026-10-24 18:00:00,1691.07,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00320,CASE-001,CUST-032,2026-10-09 11:00:00,2506.25,USD,ACH Transfer,Online,Utility Payment,US,Routine customer activity - no alert,0
+TXN-00321,CASE-001,CUST-032,2026-10-19 12:00:00,3267.31,USD,ACH Transfer,Online,Utility Payment,US,Routine customer activity - no alert,0
+TXN-00322,CASE-001,CUST-032,2026-11-02 12:00:00,3307.16,USD,ACH Transfer,Online,Regional Wholesaler,US,Routine customer activity - no alert,0
+TXN-00323,CASE-001,CUST-033,2026-10-07 15:00:00,304.67,USD,Debit Card,POS,Lowe's,US,Routine customer activity - no alert,0
+TXN-00324,CASE-001,CUST-033,2026-10-14 18:00:00,309.37,USD,Debit Card,POS,Lowe's,US,Routine customer activity - no alert,0
+TXN-00325,CASE-001,CUST-033,2026-10-13 15:00:00,276.69,USD,Debit Card,POS,Home Depot,US,Routine customer activity - no alert,0
+TXN-00326,CASE-001,CUST-033,2026-10-17 15:00:00,69.86,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0
+TXN-00327,CASE-001,CUST-034,2026-10-23 13:00:00,3874.06,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00328,CASE-001,CUST-034,2026-10-14 08:00:00,5889.72,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00329,CASE-001,CUST-034,2026-10-17 12:00:00,1040.49,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00330,CASE-001,CUST-034,2026-10-29 19:00:00,5868.01,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00331,CASE-001,CUST-034,2026-10-28 15:00:00,5164.19,USD,ACH Transfer,Online,Equipment Rental,US,Routine customer activity - no alert,0
+TXN-00332,CASE-002,CUST-035,2026-11-08 20:00:00,62.97,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00333,CASE-002,CUST-035,2026-10-22 18:00:00,56.37,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00334,CASE-002,CUST-035,2026-11-05 20:00:00,143.95,USD,Debit Card,POS,Dollar General,US,Routine customer activity - no alert,0
+TXN-00335,CASE-002,CUST-035,2026-11-05 10:00:00,128.66,USD,Debit Card,POS,Dollar General,US,Routine customer activity - no alert,0
+TXN-00336,CASE-002,CUST-035,2026-11-04 08:00:00,75.97,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00337,CASE-002,CUST-036,2026-10-16 17:00:00,1904.04,USD,ACH Transfer,Online,Fuel Card Provider,US,Routine customer activity - no alert,0
+TXN-00338,CASE-002,CUST-036,2026-10-17 12:00:00,1778.17,USD,ACH Transfer,Online,Vehicle Maintenance,US,Routine customer activity - no alert,0
+TXN-00339,CASE-002,CUST-036,2026-10-20 11:00:00,1136.13,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00340,CASE-002,CUST-036,2026-11-12 13:00:00,2451.81,USD,ACH Transfer,Online,Vehicle Maintenance,US,Routine customer activity - no alert,0
+TXN-00341,CASE-002,CUST-036,2026-11-10 10:00:00,1548.0,USD,ACH Transfer,Online,Vehicle Maintenance,US,Routine customer activity - no alert,0
+TXN-00342,CASE-002,CUST-037,2026-11-09 12:00:00,117.05,USD,Debit Card,POS,Subway,US,Routine customer activity - no alert,0
+TXN-00343,CASE-002,CUST-037,2026-11-09 09:00:00,80.88,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0
+TXN-00344,CASE-002,CUST-037,2026-10-19 20:00:00,145.65,USD,Debit Card,POS,ATM Fee Reimbursement,US,Routine customer activity - no alert,0
+TXN-00345,CASE-002,CUST-037,2026-11-07 18:00:00,147.39,USD,Debit Card,POS,ATM Fee Reimbursement,US,Routine customer activity - no alert,0
+TXN-00346,CASE-002,CUST-038,2026-10-26 09:00:00,1802.3,USD,ACH Transfer,Online,Software Subscription,US,Routine customer activity - no alert,0
+TXN-00347,CASE-002,CUST-038,2026-10-23 16:00:00,534.82,USD,ACH Transfer,Online,Office Supply Co,US,Routine customer activity - no alert,0
+TXN-00348,CASE-002,CUST-038,2026-11-05 19:00:00,1577.45,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00349,CASE-002,CUST-038,2026-10-27 18:00:00,2086.55,USD,ACH Transfer,Online,Software Subscription,US,Routine customer activity - no alert,0
+TXN-00350,CASE-002,CUST-038,2026-11-05 11:00:00,1195.81,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00351,CASE-003,CUST-039,2026-11-17 16:00:00,5280.06,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00352,CASE-003,CUST-039,2026-10-27 18:00:00,2632.17,USD,ACH Transfer,Online,Trucking Partners,US,Routine customer activity - no alert,0
+TXN-00353,CASE-003,CUST-039,2026-11-11 12:00:00,8492.39,USD,ACH Transfer,Online,Terminal Handling Fees,US,Routine customer activity - no alert,0
+TXN-00354,CASE-003,CUST-039,2026-10-24 08:00:00,11462.62,USD,ACH Transfer,Online,Trucking Partners,US,Routine customer activity - no alert,0
+TXN-00355,CASE-003,CUST-039,2026-11-04 09:00:00,2971.92,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00356,CASE-003,CUST-040,2026-10-24 14:00:00,717.05,USD,Debit Card,POS,Office Depot,US,Routine customer activity - no alert,0
+TXN-00357,CASE-003,CUST-040,2026-11-12 19:00:00,1332.47,USD,Debit Card,POS,Marriott,US,Routine customer activity - no alert,0
+TXN-00358,CASE-003,CUST-040,2026-11-07 19:00:00,1058.25,USD,Debit Card,POS,Marriott,US,Routine customer activity - no alert,0
+TXN-00359,CASE-003,CUST-040,2026-11-09 09:00:00,1192.12,USD,Debit Card,POS,Office Depot,US,Routine customer activity - no alert,0
+TXN-00360,CASE-003,CUST-041,2026-11-02 12:00:00,5654.33,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00361,CASE-003,CUST-041,2026-10-26 15:00:00,13893.92,USD,ACH Transfer,Online,Raw Material Supplier,US,Routine customer activity - no alert,0
+TXN-00362,CASE-003,CUST-041,2026-11-16 13:00:00,6987.09,USD,ACH Transfer,Online,Equipment Vendor,US,Routine customer activity - no alert,0
+TXN-00363,CASE-003,CUST-041,2026-10-31 16:00:00,23033.92,USD,ACH Transfer,Online,Equipment Vendor,US,Routine customer activity - no alert,0
+TXN-00364,CASE-003,CUST-041,2026-10-31 08:00:00,12962.79,USD,ACH Transfer,Online,Raw Material Supplier,US,Routine customer activity - no alert,0
+TXN-00365,CASE-003,CUST-042,2026-10-23 15:00:00,51.08,USD,Debit Card,POS,Starbucks,US,Routine customer activity - no alert,0
+TXN-00366,CASE-003,CUST-042,2026-11-09 18:00:00,167.34,USD,Debit Card,POS,Starbucks,US,Routine customer activity - no alert,0
+TXN-00367,CASE-003,CUST-042,2026-10-21 20:00:00,106.71,USD,Debit Card,POS,Starbucks,US,Routine customer activity - no alert,0
+TXN-00368,CASE-003,CUST-042,2026-11-14 17:00:00,77.2,USD,Debit Card,POS,Target,US,Routine customer activity - no alert,0
+TXN-00369,CASE-004,CUST-043,2026-10-16 17:00:00,106.94,USD,Debit Card,POS,Best Buy,US,Routine customer activity - no alert,0
+TXN-00370,CASE-004,CUST-043,2026-10-20 20:00:00,85.74,USD,Debit Card,POS,Netflix,US,Routine customer activity - no alert,0
+TXN-00371,CASE-004,CUST-043,2026-10-10 12:00:00,306.11,USD,Debit Card,POS,Best Buy,US,Routine customer activity - no alert,0
+TXN-00372,CASE-004,CUST-043,2026-10-14 16:00:00,117.7,USD,Debit Card,POS,Best Buy,US,Routine customer activity - no alert,0
+TXN-00373,CASE-004,CUST-043,2026-10-13 18:00:00,308.6,USD,Debit Card,POS,Best Buy,US,Routine customer activity - no alert,0
+TXN-00374,CASE-004,CUST-044,2026-10-10 13:00:00,11479.82,USD,ACH Transfer,Online,Cotton Supplier,US,Routine customer activity - no alert,0
+TXN-00375,CASE-004,CUST-044,2026-10-28 13:00:00,2189.37,USD,ACH Transfer,Online,Dye Works Inc,US,Routine customer activity - no alert,0
+TXN-00376,CASE-004,CUST-044,2026-10-11 10:00:00,10900.62,USD,ACH Transfer,Online,Payroll Services,US,Routine customer activity - no alert,0
+TXN-00377,CASE-004,CUST-044,2026-10-13 19:00:00,2762.7,USD,ACH Transfer,Online,Dye Works Inc,US,Routine customer activity - no alert,0
+TXN-00378,CASE-004,CUST-044,2026-11-03 13:00:00,8158.86,USD,ACH Transfer,Online,Cotton Supplier,US,Routine customer activity - no alert,0
+TXN-00379,CASE-004,CUST-045,2026-10-24 16:00:00,179.64,USD,Debit Card,POS,Restaurant Supply,US,Routine customer activity - no alert,0
+TXN-00380,CASE-004,CUST-045,2026-10-11 19:00:00,482.94,USD,Debit Card,POS,Restaurant Supply,US,Routine customer activity - no alert,0
+TXN-00381,CASE-004,CUST-045,2026-10-26 12:00:00,307.34,USD,Debit Card,POS,Sysco Foods,US,Routine customer activity - no alert,0
+TXN-00382,CASE-004,CUST-045,2026-10-11 15:00:00,517.54,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0
+TXN-00383,CASE-004,CUST-046,2026-10-31 09:00:00,1772.75,USD,ACH Transfer,Online,Blueprint Services,US,Routine customer activity - no alert,0
+TXN-00384,CASE-004,CUST-046,2026-10-12 09:00:00,1301.91,USD,ACH Transfer,Online,Design Software,US,Routine customer activity - no alert,0
+TXN-00385,CASE-004,CUST-046,2026-10-12 10:00:00,1170.04,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00386,CASE-004,CUST-046,2026-10-28 16:00:00,2394.03,USD,ACH Transfer,Online,Blueprint Services,US,Routine customer activity - no alert,0
+TXN-00387,CASE-004,CUST-046,2026-10-29 16:00:00,1225.71,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00388,CASE-005,CUST-047,2026-02-20 14:00:00,50.29,USD,Debit Card,POS,Coffee Shop,US,Routine customer activity - no alert,0
+TXN-00389,CASE-005,CUST-047,2026-02-04 18:00:00,190.98,USD,Debit Card,POS,Coffee Shop,US,Routine customer activity - no alert,0
+TXN-00390,CASE-005,CUST-047,2026-02-24 11:00:00,134.67,USD,Debit Card,POS,Adobe,US,Routine customer activity - no alert,0
+TXN-00391,CASE-005,CUST-047,2026-02-14 13:00:00,235.99,USD,Debit Card,POS,Staples,US,Routine customer activity - no alert,0
+TXN-00392,CASE-005,CUST-047,2026-02-14 19:00:00,49.25,USD,Debit Card,POS,Staples,US,Routine customer activity - no alert,0
+TXN-00393,CASE-005,CUST-048,2026-02-11 18:00:00,1670.54,USD,ACH Transfer,Online,Printer Supply Co,US,Routine customer activity - no alert,0
+TXN-00394,CASE-005,CUST-048,2026-02-22 15:00:00,881.96,USD,ACH Transfer,Online,Printer Supply Co,US,Routine customer activity - no alert,0
+TXN-00395,CASE-005,CUST-048,2026-02-03 14:00:00,1005.57,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00396,CASE-005,CUST-048,2026-02-12 20:00:00,1146.48,USD,ACH Transfer,Online,Printer Supply Co,US,Routine customer activity - no alert,0
+TXN-00397,CASE-005,CUST-048,2026-02-19 16:00:00,2959.07,USD,ACH Transfer,Online,Utilities,US,Routine customer activity - no alert,0
+TXN-00398,CASE-005,CUST-049,2026-02-04 14:00:00,83.65,USD,Debit Card,POS,Gas Station,US,Routine customer activity - no alert,0
+TXN-00399,CASE-005,CUST-049,2026-02-25 14:00:00,176.26,USD,Debit Card,POS,Gas Station,US,Routine customer activity - no alert,0
+TXN-00400,CASE-005,CUST-049,2026-02-02 12:00:00,128.07,USD,Debit Card,POS,Publix,US,Routine customer activity - no alert,0
+TXN-00401,CASE-005,CUST-049,2026-02-04 17:00:00,111.33,USD,Debit Card,POS,Walgreens,US,Routine customer activity - no alert,0
+TXN-00402,CASE-005,CUST-050,2026-02-22 15:00:00,77.09,USD,Debit Card,POS,Walmart,US,Routine customer activity - no alert,0
+TXN-00403,CASE-005,CUST-050,2026-02-12 16:00:00,107.19,USD,Debit Card,POS,Dollar General,US,Routine customer activity - no alert,0
+TXN-00404,CASE-005,CUST-050,2026-02-19 11:00:00,199.52,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0
+TXN-00405,CASE-005,CUST-050,2026-02-25 17:00:00,158.85,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0
+TXN-00406,CASE-005,CUST-050,2026-02-18 08:00:00,157.89,USD,Debit Card,POS,Shell Gas,US,Routine customer activity - no alert,0

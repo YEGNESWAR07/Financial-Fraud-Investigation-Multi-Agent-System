@@ -1,0 +1,51 @@
+customer_id,name,risk_rating,account_open_date,country,customer_type,pep_status,sanctions_flag,occupation,annual_income,account_number,branch,cases
+CUST-001,Marcus J. Whitfield,HIGH,2024-03-15,US,Individual,0,0,Self-Employed Contractor,65000,ACC-10001,Downtown Branch,CASE-001
+CUST-002,Linda R. Whitfield,MEDIUM,2024-03-15,US,Individual,0,0,Homemaker,0,ACC-10002,Downtown Branch,CASE-001
+CUST-003,Derek T. Whitfield,LOW,2025-01-10,US,Individual,0,0,College Student,12000,ACC-10003,Eastside Branch,CASE-001
+CUST-004,Patricia M. Gonzalez,LOW,2022-07-20,US,Individual,0,0,Retail Manager,52000,ACC-10004,Westend Branch,CASE-001
+CUST-005,Whitfield Home Repairs LLC,MEDIUM,2024-06-01,US,Corporate,0,0,Home Improvement Services,180000,ACC-10005,Downtown Branch,CASE-001
+CUST-006,Alexei Petrov,HIGH,2026-06-20,US,Individual,0,0,Unemployed,0,ACC-20001,Northgate Branch,CASE-002
+CUST-007,Yuki Tanaka,HIGH,2026-07-05,US,Individual,0,0,Part-Time Tutor,15000,ACC-20002,Southside Branch,CASE-002
+CUST-008,Maria Santos,MEDIUM,2026-07-15,US,Individual,0,0,Freelance Translator,22000,ACC-20003,Midtown Branch,CASE-002
+CUST-009,James K. Oduya,HIGH,2026-08-01,US,Individual,0,0,Delivery Driver,28000,ACC-20004,Eastside Branch,CASE-002
+CUST-010,Elena Voss,MEDIUM,2026-06-25,US,Individual,0,0,Cashier,24000,ACC-20005,Northgate Branch,CASE-002
+CUST-011,David Chen,LOW,2023-02-10,US,Individual,0,0,Software Developer,95000,ACC-20006,Midtown Branch,CASE-002
+CUST-012,Global Trade Dynamics Inc.,HIGH,2026-04-01,US,Corporate,0,0,Import/Export Consulting,500000,ACC-30001,Financial District,CASE-003
+CUST-013,Raymond A. Fischer,HIGH,2026-04-01,US,Individual,0,0,Company Director,120000,ACC-30002,Financial District,CASE-003
+CUST-014,Sapphire Logistics LLC,MEDIUM,2026-05-15,US,Corporate,0,0,Freight and Logistics,350000,ACC-30003,Westend Branch,CASE-003
+CUST-015,Nadia K. Volkov,MEDIUM,2025-11-20,US,Individual,0,0,Accountant,72000,ACC-30004,Southside Branch,CASE-003
+CUST-016,Crescent Bay Ventures,HIGH,2026-06-10,US,Corporate,0,0,Investment Consulting,0,ACC-30005,Financial District,CASE-003
+CUST-017,Hassan Al-Farsi,HIGH,2025-09-10,US,Individual,1,0,Import Business Owner,85000,ACC-40001,Downtown Branch,CASE-004
+CUST-018,Farsi Trading Company,HIGH,2025-09-15,US,Corporate,0,0,Textile Import/Export,420000,ACC-40002,Downtown Branch,CASE-004
+CUST-019,Priya Sharma,MEDIUM,2024-01-20,US,Individual,0,0,Jewelry Designer,55000,ACC-40003,Midtown Branch,CASE-004
+CUST-020,Viktor Lebedev,HIGH,2026-02-05,US,Individual,0,1,Commodities Broker,150000,ACC-40004,Financial District,CASE-004
+CUST-021,Oceanic Exports Ltd.,MEDIUM,2025-06-01,US,Corporate,0,0,Seafood Export,600000,ACC-40005,Eastside Branch,CASE-004
+CUST-022,Fatima Zahra,LOW,2023-08-15,US,Individual,0,0,University Professor,78000,ACC-40006,Northgate Branch,CASE-004
+CUST-023,Jordan M. Calloway,HIGH,2026-01-12,US,Individual,0,0,Freelance Consultant,45000,ACC-50001,Southside Branch,CASE-005
+CUST-024,Taylor R. Calloway,HIGH,2026-03-05,US,Individual,0,0,Online Reseller,30000,ACC-50002,Westend Branch,CASE-005
+CUST-025,Calloway Digital Services,MEDIUM,2026-04-20,US,Corporate,0,0,IT Consulting,0,ACC-50003,Southside Branch,CASE-005
+CUST-026,Morgan S. Davis,HIGH,2026-05-10,US,Individual,0,0,Gig Worker,18000,ACC-50004,Eastside Branch,CASE-005
+CUST-027,Apex Credit Solutions LLC,MEDIUM,2025-10-01,US,Corporate,0,0,Credit Repair Services,200000,ACC-50005,Midtown Branch,CASE-005
+CUST-028,Robin A. Prescott,LOW,2021-05-30,US,Individual,0,0,Registered Nurse,68000,ACC-50006,Northgate Branch,CASE-005
+CUST-029,Samuel T. Brooks,LOW,2020-04-12,US,Individual,0,0,High School Teacher,55000,ACC-60001,Westend Branch,CASE-001
+CUST-030,Angela M. Rivera,LOW,2019-11-05,US,Individual,0,0,Dental Hygienist,62000,ACC-60002,Eastside Branch,CASE-004
+CUST-031,Ruth E. Whitfield,LOW,2021-08-17,US,Individual,0,0,Retired Teacher,41000,ACC-70001,Downtown Branch,CASE-001
+CUST-032,Corner Stop Convenience,MEDIUM,2022-02-14,US,Corporate,0,0,Convenience Retail,240000,ACC-70002,Westend Branch,CASE-001
+CUST-033,Nathaniel R. Cole,LOW,2023-06-30,US,Individual,0,0,Electrician,58000,ACC-70003,Eastside Branch,CASE-001
+CUST-034,Bright Leaf Landscaping,MEDIUM,2021-03-22,US,Corporate,0,0,Landscaping Services,140000,ACC-70004,Northgate Branch,CASE-001
+CUST-035,Grace O. Bennett,LOW,2020-09-08,US,Individual,0,0,Pharmacy Technician,44000,ACC-70005,Midtown Branch,CASE-002
+CUST-036,Metro courier Services LLC,MEDIUM,2023-01-19,US,Corporate,0,0,Same-Day Courier,190000,ACC-70006,Southside Branch,CASE-002
+CUST-037,Ibrahim H. Nassar,LOW,2022-11-02,US,Individual,0,0,Taxi Driver,39000,ACC-70007,Northgate Branch,CASE-002
+CUST-038,Lena M. Fischer,LOW,2021-07-11,US,Individual,0,0,Bookkeeper,51000,ACC-70008,Financial District,CASE-002
+CUST-039,Harbor Point Freight LLC,MEDIUM,2022-05-26,US,Corporate,0,0,Freight Brokerage,320000,ACC-70009,Financial District,CASE-003
+CUST-040,Samuel K. Adler,LOW,2020-02-28,US,Individual,0,0,Marine Insurance Broker,96000,ACC-70010,Financial District,CASE-003
+CUST-041,Silverline Manufacturing Co.,LOW,2019-10-14,US,Corporate,0,0,Industrial Parts Manufacturing,780000,ACC-70011,Westend Branch,CASE-003
+CUST-042,Diane P. Okafor,LOW,2023-03-07,US,Individual,0,0,Logistics Coordinator,62000,ACC-70012,Midtown Branch,CASE-003
+CUST-043,Rahul R. Mehta,LOW,2021-12-03,US,Individual,0,0,Software Engineer,105000,ACC-70013,Midtown Branch,CASE-004
+CUST-044,Golden Arc Textiles Inc.,MEDIUM,2022-08-21,US,Corporate,0,0,Textile Wholesale,410000,ACC-70014,Downtown Branch,CASE-004
+CUST-045,Yusuf A. Demir,LOW,2020-06-15,US,Individual,0,0,Restaurant Owner,72000,ACC-70015,Eastside Branch,CASE-004
+CUST-046,Miriam L. Cohen,LOW,2018-04-09,US,Individual,0,0,Architect,88000,ACC-70016,Northgate Branch,CASE-004
+CUST-047,Tyler J. Brooks,LOW,2022-10-25,US,Individual,0,0,Graphic Designer,48000,ACC-70017,Southside Branch,CASE-005
+CUST-048,Northstar Office Supply,MEDIUM,2021-01-30,US,Corporate,0,0,Office Equipment Retail,260000,ACC-70018,Westend Branch,CASE-005
+CUST-049,Priscilla A. Moore,LOW,2019-07-19,US,Individual,0,0,Medical Assistant,43000,ACC-70019,Midtown Branch,CASE-005
+CUST-050,Owen P. Fitzgerald,LOW,2023-09-12,US,Individual,0,0,Warehouse Associate,37000,ACC-70020,Eastside Branch,CASE-005
