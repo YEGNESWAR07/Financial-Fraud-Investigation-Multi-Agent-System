@@ -7,14 +7,27 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 
-# Generated databases & vector stores
+# Databases & vector stores
 *.db
 *.db-wal
 *.db-shm
 chroma_db/
 
-# Frontend dependencies & build output
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Node
 node_modules/
 dist/
 dist-ssr/
 .vite/
+
+# OS
+.DS_Store
+Thumbs.db
