@@ -1,6 +1,8 @@
 # Financial Fraud Investigation Multi-Agent System
 
-> **Intro Video:** Watch the application walkthrough in [brag-output/brag.mp4](brag-output/brag.mp4).
+[![Watch Application Walkthrough](brag-output/brag.jpg)](brag-output/brag.mp4)
+
+> **Video Walkthrough:** Click the preview above (or [open brag-output/brag.mp4](brag-output/brag.mp4)) to watch the full application demo.
 
 An evidence-grounded, human-controlled investigation prototype. The system ingests synthetic alerts, retrieves cited policy evidence from a local RAG
 index, runs a nine-node LangGraph investigation, and requires an analyst decision before any

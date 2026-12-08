@@ -14,6 +14,7 @@ demo_output.txt
 # Generated data stores and build output
 brag-output/*
 !brag-output/brag.mp4
+!brag-output/brag.jpg
 *.db
 *.db-wal
 *.db-shm
