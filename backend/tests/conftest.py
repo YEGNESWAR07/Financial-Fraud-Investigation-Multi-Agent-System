@@ -232,26 +232,26 @@ class _StubRecursiveCharacterTextSplitter:
 def _install_stub_embeddings() -> None:
     """Replace sentence-transformers before app.rag.embedder imports it."""
     module = types.ModuleType("sentence_transformers")
-    module.SentenceTransformer = _StubSentenceTransformer
+    setattr(module, "SentenceTransformer", _StubSentenceTransformer)
     sys.modules["sentence_transformers"] = module
 
 
 def _install_stub_splitter() -> None:
     """Avoid importing langchain's splitter stack in the default fast suite."""
     module = types.ModuleType("langchain_text_splitters")
-    module.RecursiveCharacterTextSplitter = _StubRecursiveCharacterTextSplitter
+    setattr(module, "RecursiveCharacterTextSplitter", _StubRecursiveCharacterTextSplitter)
     sys.modules["langchain_text_splitters"] = module
 
 
 def _install_chroma_stub() -> None:
     """Replace ChromaDB with the fast in-memory double used by default tests."""
     module = types.ModuleType("chromadb")
-    module.__version__ = "test-double"
-    module.PersistentClient = _FakeChromaClient
-    module.EphemeralClient = _FakeChromaClient
+    setattr(module, "__version__", "test-double")
+    setattr(module, "PersistentClient", _FakeChromaClient)
+    setattr(module, "EphemeralClient", _FakeChromaClient)
     errors = types.ModuleType("chromadb.errors")
-    errors.NotFoundError = _FakeNotFoundError
-    module.errors = errors
+    setattr(errors, "NotFoundError", _FakeNotFoundError)
+    setattr(module, "errors", errors)
     sys.modules["chromadb"] = module
     sys.modules["chromadb.errors"] = errors
 
