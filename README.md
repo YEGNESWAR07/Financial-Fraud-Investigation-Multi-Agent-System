@@ -107,12 +107,11 @@ From the repository root:
 
 ```bash
 cd backend
-python -m venv .venv
-.venv\Scripts\python.exe -m pip install -r requirements.txt
-.venv\Scripts\python.exe -m app.database.init_db
-.venv\Scripts\python.exe -m app.services.data_loader
-.venv\Scripts\python.exe -m app.rag.ingest
-.venv\Scripts\python.exe -m uvicorn app.main:app --reload --port 8000
+python -m pip install -r requirements.txt
+python -m app.database.init_db
+python -m app.services.data_loader
+python -m app.rag.ingest
+python -m uvicorn app.main:app --reload --port 8000
 ```
 
 The API is then available at `http://localhost:8000` and interactive docs at
