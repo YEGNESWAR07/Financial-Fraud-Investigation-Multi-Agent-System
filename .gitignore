@@ -1,6 +1,7 @@
 # Environment files
 .env
 .env.*
+pyrefly.toml
 
 # Python caches & test artifacts
 __pycache__/
