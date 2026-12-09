@@ -9,22 +9,24 @@ echo ============================================================
 echo.
 echo [1/4] Installing backend dependencies...
 cd /d "%~dp0backend"
-python -m pip install -r requirements.txt
+if not exist ".venv\Scripts\python.exe" python -m venv .venv
+if errorlevel 1 goto :error
+".venv\Scripts\python.exe" -m pip install -r requirements.txt
 if errorlevel 1 goto :error
 
 echo.
 echo [2/4] Initializing database and users...
-python -m app.database.init_db
+".venv\Scripts\python.exe" -m app.database.init_db
 if errorlevel 1 goto :error
 
 echo.
 echo [3/4] Loading synthetic data...
-python -m app.services.data_loader
+".venv\Scripts\python.exe" -m app.services.data_loader
 if errorlevel 1 goto :error
 
 echo.
 echo [4/4] Building the knowledge index...
-python -m app.rag.ingest
+".venv\Scripts\python.exe" -m app.rag.ingest
 if errorlevel 1 goto :error
 
 echo.
