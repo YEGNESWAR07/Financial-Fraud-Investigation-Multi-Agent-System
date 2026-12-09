@@ -13,6 +13,7 @@ import {
   FormControl,
   FormControlLabel,
   FormHelperText,
+  Link,
   MenuItem,
   Paper,
   Radio,
@@ -25,7 +26,7 @@ import GavelIcon from '@mui/icons-material/Gavel';
 import SendIcon from '@mui/icons-material/Send';
 import StatusChip from './StatusChip.jsx';
 import EvidenceHover from './EvidenceHover.jsx';
-import { asArray, citationLabel, textOf } from '../utils/format.js';
+import { asArray, citationLabel, safeExternalUrl, textOf } from '../utils/format.js';
 import { evidenceFullText, findEvidence } from '../utils/evidence.js';
 
 const DECISIONS = ['APPROVE', 'REJECT', 'REQUEST_MORE_EVIDENCE'];
@@ -332,15 +333,27 @@ export default function AnalystReviewDialog({
                     evidenceFullText(citation) ||
                     evidenceFullText(findEvidence(citation?.chunk_id, retrievedEvidence));
                   return (
-                    <EvidenceHover
-                      key={index}
-                      label={citationLabel(citation, index)}
-                      fullText={fullText}
-                    >
-                      <Typography component="span" variant="caption" color="text.secondary">
-                        [{index + 1}] {citationLabel(citation, index)}
-                      </Typography>
-                    </EvidenceHover>
+                    <React.Fragment key={index}>
+                      <EvidenceHover
+                        label={citationLabel(citation, index)}
+                        fullText={fullText}
+                      >
+                        <Typography component="span" variant="caption" color="text.secondary">
+                          [{index + 1}] {citationLabel(citation, index)}
+                        </Typography>
+                      </EvidenceHover>
+                      {safeExternalUrl(citation?.source_url) && (
+                        <Link
+                          href={safeExternalUrl(citation.source_url)}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          variant="caption"
+                          sx={{ ml: 1 }}
+                        >
+                          Open source
+                        </Link>
+                      )}
+                    </React.Fragment>
                   );
                 })}
               </Stack>

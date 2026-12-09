@@ -1,8 +1,14 @@
 import React from 'react';
-import { Box, Button, Divider, Paper, Stack, Typography } from '@mui/material';
+import { Box, Button, Divider, Link, Paper, Stack, Typography } from '@mui/material';
 import DescriptionIcon from '@mui/icons-material/Description';
 import DownloadIcon from '@mui/icons-material/Download';
-import { asArray, citationLabel, formatDateTime, textOf } from '../../utils/format.js';
+import {
+  asArray,
+  citationLabel,
+  formatDateTime,
+  safeExternalUrl,
+  textOf,
+} from '../../utils/format.js';
 import { BulletList } from './CaseParts.jsx';
 
 function NarrativeCitations({ citations }) {
@@ -14,9 +20,19 @@ function NarrativeCitations({ citations }) {
       ) : (
         <Box component="ol" sx={{ pl: 2.5, m: 0 }}>
           {citations.map((item, index) => (
-            <Typography component="li" variant="body2" key={index} sx={{ mb: 0.5 }}>
-              {citationLabel(item, index)}
-            </Typography>
+            <Box component="li" key={index} sx={{ mb: 0.5 }}>
+              <Typography variant="body2">{citationLabel(item, index)}</Typography>
+              {safeExternalUrl(item?.source_url) && (
+                <Link
+                  href={safeExternalUrl(item.source_url)}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  variant="caption"
+                >
+                  Open official source
+                </Link>
+              )}
+            </Box>
           ))}
         </Box>
       )}

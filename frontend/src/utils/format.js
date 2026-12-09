@@ -71,9 +71,24 @@ export function citationLabel(citation, index = 0) {
     textOf(citation.source_document ?? citation.document ?? citation.source) || 'Policy document';
   const page = citation.page_number ?? citation.page;
   const chunk = textOf(citation.chunk_id ?? citation.citation);
-  return [source, page !== undefined && page !== null && page !== '' ? `p.${page}` : '', chunk]
+  return [
+    source,
+    page !== undefined && page !== null && page !== '' && Number(page) > 0 ? `p.${page}` : '',
+    chunk,
+  ]
     .filter(Boolean)
     .join(' - ') || `Citation ${index + 1}`;
+}
+
+export function safeExternalUrl(value) {
+  if (typeof value !== 'string' || !value.trim()) return '';
+  try {
+    const url = new URL(value);
+    if (url.protocol !== 'https:' || url.username || url.password) return '';
+    return url.href;
+  } catch (error) {
+    return '';
+  }
 }
 
 export function formatDate(value) {

@@ -60,6 +60,9 @@ def policy_retrieval_node(state: dict[str, Any]) -> dict[str, Any]:
             "page_number": item["page_number"],
             "score": item["score"],
             "citation": rag_service.format_citation(item),
+            "source_type": item.get("source_type", "LOCAL"),
+            "source_url": item.get("source_url"),
+            "published_date": item.get("published_date"),
             # Carried into the review payload so a hover can reveal the exact
             # approved passage behind this citation.
             "content": item.get("content", ""),
@@ -73,11 +76,21 @@ def policy_retrieval_node(state: dict[str, Any]) -> dict[str, Any]:
         node_name="policy_retrieval",
         started_at=started,
         routing_decision="transaction_analysis",
-        validation_result="TOP_3_RETRIEVED",
+        validation_result=(
+            "OFFICIAL_SOURCE_FALLBACK"
+            if all(item.get("source_type") == "EXTERNAL" for item in results)
+            else "TOP_3_RETRIEVED"
+        ),
         retrieved_evidence=results,
         retrieval_queries=state.get("retrieval_queries", [])
-        + [f"policy_retrieval: {alert.get('alert_type', '')}"],
-        retrieval_status="OK",
+        + [
+            f"official_sources: {results[0].get('query_text', '')}"
+            if results[0].get("source_type") == "EXTERNAL"
+            else f"policy_retrieval: {alert.get('alert_type', '')}"
+        ],
+        retrieval_status=(
+            "EXTERNAL" if results[0].get("source_type") == "EXTERNAL" else "OK"
+        ),
         citations=citations,
         workflow_status="RUNNING",
     )

@@ -213,6 +213,8 @@ class RetrievedEvidence(Base):
     chunk_id = Column(String(100), nullable=False)
     content = Column(Text, nullable=False)
     source_document = Column(String(300), nullable=False)
+    source_type = Column(String(30), default="LOCAL", nullable=False)
+    source_url = Column(String(2048), nullable=True)
     page_number = Column(Integer, nullable=False)
     similarity_score = Column(Float, nullable=False)
     query_text = Column(Text, nullable=True)

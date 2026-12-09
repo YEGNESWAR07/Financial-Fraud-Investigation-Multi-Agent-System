@@ -17,6 +17,7 @@ flowchart LR
     Graph --> LLM[LLM Provider Abstraction]
     LLM --> Ollama[Ollama qwen2.5:7b]
     RAG --> Chroma[(ChromaDB)]
+    RAG -->|insufficient local evidence| Tavily[Tavily official-source search]
     WF --> DB[(SQLite)]
     API --> DB
     RAG --> PDFs[Knowledge Pack PDFs]
@@ -92,7 +93,7 @@ Node responsibilities:
 
 ```mermaid
 flowchart LR
-    P1[3 PDFs x 18 pages] --> L[PyMuPDF page loader]
+    P1[Knowledge Pack PDFs] --> L[PyMuPDF page loader]
     L --> C[RecursiveCharacterTextSplitter 600 / 100]
     C --> E[all-MiniLM-L6-v2 embeddings]
     E --> V[(ChromaDB - cosine)]
@@ -100,6 +101,9 @@ flowchart LR
     QE --> V
     V --> R[Top-3 results + score]
     R --> F[Citation: source, page, chunk id]
+    R -->|no result or score below threshold| T[Tavily search with official-domain allowlist]
+    T --> U[HTTPS URL and domain validation]
+    U --> C[Citation: title, URL, source type]
 ```
 
 Ingestion is idempotent: `ingest_knowledge_pack()` skips when the active generation is non-empty
@@ -114,6 +118,16 @@ active and previous generations stay protected. Metadata in
 `backend/chroma_db/index_metadata.json` records the embedding model, chunk settings, generation id,
 document list, and indexed timestamp. Each indexed source is also upserted as a `PolicySource` row,
 and retrieved evidence links to it by source filename.
+
+When local results are absent or their best similarity is below
+`EXTERNAL_SEARCH_MIN_LOCAL_SCORE` (default `0.45`), the workflow uses Tavily if
+`TAVILY_API_KEY` is configured. The outbound query is built from a generic, locally mapped alert
+category only; case observations, customer identifiers, and transaction details are never sent.
+Only HTTPS results on the built-in official regulator/government domain allowlist are retained.
+Their title, URL, source type, content excerpt, and retrieval score are persisted and surfaced as
+clickable citations. If no local evidence exists or a configured external search fails, the
+workflow routes to manual review. With no Tavily key, available local results retain the prior
+behavior.
 
 ---
 
@@ -208,6 +222,8 @@ Notable settings:
 - `CHECKPOINT_DB_PATH` optionally overrides the SQLite file holding durable graph checkpoints
 - `CHROMA_PERSIST_DIR` defaults to `backend/chroma_db`
 - `KNOWLEDGE_PACK_DIR` defaults to `<project>/knowledge_pack`
+- `TAVILY_API_KEY` enables official-source external fallback; optional
+  `EXTERNAL_SEARCH_MIN_LOCAL_SCORE` defaults to `0.45`
 
 ---
 

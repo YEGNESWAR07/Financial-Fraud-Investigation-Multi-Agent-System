@@ -4,13 +4,14 @@ import {
   Button,
   Chip,
   LinearProgress,
+  Link,
   Paper,
   Stack,
   Typography,
 } from '@mui/material';
 import FindInPageIcon from '@mui/icons-material/FindInPage';
 import { MONO_FONT_FAMILY } from '../theme.js';
-import { formatScore, textOf } from '../utils/format.js';
+import { formatScore, safeExternalUrl, textOf } from '../utils/format.js';
 
 function scoreInfo(raw) {
   const numeric = Number(raw);
@@ -25,9 +26,11 @@ function EvidenceCard({ item, index }) {
   const score = scoreInfo(item.similarity_score ?? item.score);
   const source = textOf(item.source_document) || 'Unknown source';
   const page = item.page_number ?? item.page;
-  const sourceLabel = page !== undefined && page !== null && page !== ''
+  const sourceLabel = page !== undefined && page !== null && page !== '' && Number(page) > 0
     ? `${source} - p.${page}`
     : source;
+  const sourceUrl = safeExternalUrl(item.source_url);
+  const isExternal = item.source_type === 'EXTERNAL';
   const content = textOf(item.content);
 
   return (
@@ -54,13 +57,13 @@ function EvidenceCard({ item, index }) {
             sx={{ maxWidth: '100%' }}
           />
           <Typography variant="caption" color="text.secondary" sx={{ fontFamily: MONO_FONT_FAMILY }}>
-            CHUNK {String(index + 1).padStart(2, '0')}
+            {isExternal ? 'EXTERNAL SOURCE' : `CHUNK ${String(index + 1).padStart(2, '0')}`}
           </Typography>
         </Stack>
         <Box sx={{ width: { xs: 96, sm: 132 }, flexShrink: 0 }}>
           <Stack direction="row" justifyContent="space-between" sx={{ mb: 0.5 }}>
             <Typography variant="caption" color="text.secondary" sx={{ fontSize: '0.65rem' }}>
-              MATCH
+              {isExternal ? 'SEARCH SCORE' : 'MATCH'}
             </Typography>
             <Typography
               variant="caption"
@@ -124,6 +127,18 @@ function EvidenceCard({ item, index }) {
           <Typography variant="caption" color="text.secondary" sx={{ display: 'block', mt: 1.5 }}>
             Retrieved for: {textOf(item.query_text)}
           </Typography>
+        )}
+
+        {sourceUrl && (
+          <Link
+            href={sourceUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            variant="caption"
+            sx={{ display: 'block', mt: 1.25, overflowWrap: 'anywhere' }}
+          >
+            View official source
+          </Link>
         )}
 
         {content.length > 320 && (

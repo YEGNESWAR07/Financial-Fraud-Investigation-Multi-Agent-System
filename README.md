@@ -1,8 +1,9 @@
 # Financial Fraud Investigation Multi-Agent System
 
-An evidence-grounded, human-controlled investigation prototype. The system ingests synthetic alerts, retrieves cited policy evidence from a local RAG
-index, runs a nine-node LangGraph investigation, and requires an analyst decision before any
-narrative report is produced.
+An evidence-grounded, human-controlled investigation prototype. The system ingests synthetic
+alerts, retrieves cited policy evidence from a local RAG index (with an official-source Tavily
+fallback when local evidence is insufficient), runs a nine-node LangGraph investigation, and
+requires an analyst decision before any narrative report is produced.
 
 > **All people, accounts, transactions, and alerts in this repository are synthetic. No real
 > individual is implicated. No automated component labels a person as fraudulent; that decision
@@ -42,9 +43,11 @@ The build followed the required order, and each stage was verified before the ne
 1. **Database** — 13 SQLAlchemy tables, indexes, deterministic legacy duplicate cleanup, seeded users.
 2. **Synthetic data** — 50 customers, 406 transactions, 5 alerted cases; strict validator passes.
 3. **Knowledge pack** — 3 original 18-page educational PDFs with extractable text.
-4. **RAG** — PyMuPDF load → 600/100 chunking → local embeddings → 108 ChromaDB vectors → default
-   top-3 retrieval with source/page/chunk citations, generation-based atomic publication, serialized
-   rebuilds with compare-and-swap, and linked policy sources. RAG tests run against an in-memory index with a stubbed embedder by default.
+4. **RAG** — PyMuPDF load → 600/100 chunking → local embeddings → ChromaDB retrieval with
+   source/page/chunk citations, generation-based atomic publication, serialized rebuilds with
+   compare-and-swap, and linked policy sources. If no local result meets the configured relevance
+   threshold, Tavily searches a fixed allowlist of official regulators and government sources.
+   Result URLs are validated against that allowlist and retained in evidence and report citations.
 5. **LangGraph state** — explicit `TypedDict` preserving case input, alerts, entities, evidence,
    agent outputs, verification, analyst decision, workflow status, citations, final report, and
    audit history.
@@ -116,6 +119,13 @@ python -m uvicorn app.main:app --reload --port 8000
 
 The API is then available at `http://localhost:8000` and interactive docs at
 `http://localhost:8000/docs`.
+
+To enable external official-source fallback, copy `backend/.env.example` to `backend/.env` and
+set `TAVILY_API_KEY` to your Tavily key. External queries contain only a generic mapped alert
+category; customer, transaction, and trigger-reason details are not sent. Local evidence remains
+preferred when its best similarity score is at least `EXTERNAL_SEARCH_MIN_LOCAL_SCORE` (default
+`0.45`). Without a key, existing local results remain usable; when no local evidence exists, the
+investigation stops for manual review rather than silently proceeding without citations.
 
 On Windows you can instead run `run_backend.bat` from the repository root. It starts the app
 without `--reload` and hardcodes port 8000, so change the script if you need a different port.

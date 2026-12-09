@@ -451,10 +451,30 @@ def ensure_case_scoped_indexes(bind=None):
             print(f"[DB] Could not migrate {table}: {exc}")
 
 
+def ensure_retrieved_evidence_source_columns(bind=None):
+    """Add source provenance columns to existing retrieved-evidence tables."""
+    connection_source = bind if bind is not None else engine
+    with connection_source.begin() as connection:
+        inspector = inspect(connection)
+        if "retrieved_evidences" not in inspector.get_table_names():
+            return
+        columns = _table_columns(inspector, "retrieved_evidences")
+        if "source_type" not in columns:
+            connection.execute(text(
+                "ALTER TABLE retrieved_evidences "
+                "ADD COLUMN source_type VARCHAR(30) NOT NULL DEFAULT 'LOCAL'"
+            ))
+        if "source_url" not in columns:
+            connection.execute(text(
+                "ALTER TABLE retrieved_evidences ADD COLUMN source_url VARCHAR(2048)"
+            ))
+
+
 def init_database():
     """Create tables, migrate indexes, and seed essential data."""
     print("[DB] Creating all tables...")
     create_all_tables()
+    ensure_retrieved_evidence_source_columns()
     ensure_case_scoped_indexes()
     print("[DB] Tables created successfully.")
 

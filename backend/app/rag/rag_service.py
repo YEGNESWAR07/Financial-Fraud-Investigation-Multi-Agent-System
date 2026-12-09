@@ -9,10 +9,20 @@ from __future__ import annotations
 
 from typing import Any
 
+from app.rag.external_search import (
+    ExternalSearchError,
+    official_search_query,
+    search_official_sources,
+)
 from app.rag.ingest import ingest_knowledge_pack
+from app.rag.loader import load_document_names
 from app.rag.retriever import RetrievalError, retrieve
 from app.rag.vector_store import collection_count
-from app.utils.config import TOP_K_RETRIEVAL
+from app.utils.config import (
+    EXTERNAL_SEARCH_MIN_LOCAL_SCORE,
+    TOP_K_RETRIEVAL,
+    TAVILY_API_KEY,
+)
 from app.utils.helpers import get_logger
 
 logger = get_logger(__name__)
@@ -36,6 +46,9 @@ class RAGService:
     def ensure_indexed(self) -> dict:
         """Populate the vector index on first use if it is empty."""
         if collection_count() == 0:
+            if not load_document_names():
+                logger.info("No local knowledge PDFs found; external fallback may be used")
+                return {"status": "no_local_documents", "vector_count": 0}
             logger.info("Knowledge index is empty; running ingestion")
             return ingest_knowledge_pack()
         return {"status": "already_indexed", "vector_count": collection_count()}
@@ -57,11 +70,34 @@ class RAGService:
         observations = " ".join((case_observations or "").split())[:600]
         query = f"{focus}. Case observations: {observations}".strip()
         logger.debug("RAG query for %s: %s", task, query)
-        return self.retrieve(query, top_k=top_k)
+        local_results = self.retrieve(query, top_k=top_k)
+        if local_results and max(item.get("score", 0.0) for item in local_results) >= (
+            EXTERNAL_SEARCH_MIN_LOCAL_SCORE
+        ):
+            return local_results
+        if local_results and not TAVILY_API_KEY:
+            return local_results
+
+        try:
+            external_results = search_official_sources(
+                official_search_query(alert_type),
+                top_k=top_k or self.top_k,
+            )
+            return external_results or local_results
+        except ExternalSearchError as exc:
+            logger.warning("External fallback failed: %s", exc)
+            if local_results:
+                return local_results
+            raise RetrievalError(str(exc)) from exc
 
     @staticmethod
     def format_citation(result: dict[str, Any]) -> str:
         """Return a stable human-readable citation string."""
+        if result.get("source_type") == "EXTERNAL":
+            return (
+                f"{result.get('source_document', 'Official source')}. "
+                f"{result.get('source_url', '')}"
+            ).strip()
         return (
             f"{result.get('source_document', 'unknown')} "
             f"(p. {result.get('page_number', 0)}, "

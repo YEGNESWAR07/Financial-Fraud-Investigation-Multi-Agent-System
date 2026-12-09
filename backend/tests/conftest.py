@@ -35,6 +35,8 @@ os.environ["CHECKPOINT_DB_PATH"] = os.path.join(
 os.environ["CHROMA_PERSIST_DIR"] = os.path.join(_TEST_ROOT, "chroma_db").replace(
     "\\", "/"
 )
+# Prevent live Tavily network calls in tests when .env defines TAVILY_API_KEY.
+os.environ["TAVILY_API_KEY"] = ""
 
 # all-MiniLM-L6-v2 produces 384-dimensional vectors. Test embeddings keep that
 # contract while staying deterministic and effectively free to compute.

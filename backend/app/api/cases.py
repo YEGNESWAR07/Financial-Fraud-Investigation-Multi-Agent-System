@@ -144,6 +144,8 @@ def get_case_evidence(identifier: str, db: Session = Depends(get_db)):
         {
             "chunk_id": e.chunk_id,
             "source_document": e.source_document,
+            "source_type": e.source_type,
+            "source_url": e.source_url,
             "page_number": e.page_number,
             "content": e.content,
             "similarity_score": e.similarity_score,

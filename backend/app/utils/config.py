@@ -62,6 +62,13 @@ CHROMA_COLLECTION_NAME = os.getenv("CHROMA_COLLECTION_NAME", "fraud_knowledge")
 CHUNK_SIZE = int(os.getenv("CHUNK_SIZE", "600"))
 CHUNK_OVERLAP = int(os.getenv("CHUNK_OVERLAP", "100"))
 TOP_K_RETRIEVAL = int(os.getenv("TOP_K_RETRIEVAL", "3"))
+TAVILY_API_KEY = os.getenv("TAVILY_API_KEY", "").strip()
+EXTERNAL_SEARCH_MIN_LOCAL_SCORE = float(
+    os.getenv("EXTERNAL_SEARCH_MIN_LOCAL_SCORE", "0.45")
+)
+EXTERNAL_SEARCH_TIMEOUT_SECONDS = int(
+    os.getenv("EXTERNAL_SEARCH_TIMEOUT_SECONDS", "15")
+)
 
 # --- Knowledge pack ----------------------------------------------------------
 KNOWLEDGE_PACK_DIR = os.getenv(

@@ -207,6 +207,8 @@ class RetrievedEvidenceRead(BaseModel):
     chunk_id: str
     content: str
     source_document: str
+    source_type: str = "LOCAL"
+    source_url: Optional[str] = None
     page_number: int
     similarity_score: float
     query_text: Optional[str] = None

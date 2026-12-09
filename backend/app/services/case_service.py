@@ -178,13 +178,18 @@ def persist_state(db: Session, case: FraudCase, state: dict[str, Any]) -> None:
         source_name = str(
             item.get("source_document") or item.get("source") or "unknown"
         )
+        source_type = str(item.get("source_type") or "LOCAL").upper()
         db.add(RetrievedEvidence(
             id=_uuid(),
             case_id=case.id,
-            policy_source_id=policy_source_ids.get(source_name),
+            policy_source_id=(
+                policy_source_ids.get(source_name) if source_type == "LOCAL" else None
+            ),
             chunk_id=item.get("chunk_id", ""),
             content=item.get("content", ""),
             source_document=source_name,
+            source_type=source_type,
+            source_url=item.get("source_url"),
             page_number=int(item.get("page_number", 0) or 0),
             similarity_score=float(item.get("score", 0.0) or 0.0),
             query_text=item.get("query_text", ""),

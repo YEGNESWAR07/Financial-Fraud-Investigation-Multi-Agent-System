@@ -12,7 +12,10 @@ import pytest
 from sqlalchemy import create_engine, event, inspect, text
 from sqlalchemy.pool import StaticPool
 
-from app.database.init_db import ensure_case_scoped_indexes
+from app.database.init_db import (
+    ensure_case_scoped_indexes,
+    ensure_retrieved_evidence_source_columns,
+)
 
 
 LEGACY_DDL = (
@@ -390,6 +393,26 @@ def test_migration_is_idempotent(legacy_engine, capsys):
     )
     assert "Skipped" not in output
     _assert_migrated(legacy_engine)
+
+
+def test_retrieved_evidence_source_migration_is_idempotent(legacy_engine):
+    with legacy_engine.begin() as connection:
+        connection.execute(text("""
+            CREATE TABLE retrieved_evidences (
+                id TEXT PRIMARY KEY,
+                source_document TEXT NOT NULL
+            )
+        """))
+
+    ensure_retrieved_evidence_source_columns(legacy_engine)
+    ensure_retrieved_evidence_source_columns(legacy_engine)
+
+    columns = {
+        column["name"]: column
+        for column in inspect(legacy_engine).get_columns("retrieved_evidences")
+    }
+    assert columns["source_type"]["nullable"] is False
+    assert columns["source_url"]["nullable"] is True
 
 
 def test_duplicate_rows_remain_rejected_after_migration(legacy_engine):
