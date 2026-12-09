@@ -28,3 +28,21 @@ test('keyboard focus opens the disclosure and Escape closes it with focus restor
   await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
   expect(trigger).toHaveFocus();
 });
+
+test('hovering opens the disclosure without a modal backdrop and unhovering closes it', async () => {
+  const user = userEvent.setup();
+  render(
+    <EvidenceHover label="E2" fullText="Full passage for E2">E2</EvidenceHover>,
+  );
+
+  const trigger = screen.getByRole('button', { name: /show evidence details for e2/i });
+  await user.hover(trigger);
+
+  const dialog = await screen.findByRole('dialog');
+  expect(dialog).toHaveTextContent('Full passage for E2');
+  expect(document.body.style.overflow).not.toBe('hidden');
+  expect(document.querySelector('.MuiBackdrop-root')).toBeNull();
+
+  await user.unhover(trigger);
+  await waitFor(() => expect(screen.queryByRole('dialog')).not.toBeInTheDocument());
+});
